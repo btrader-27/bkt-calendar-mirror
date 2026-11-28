@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T16:50:14Z",
+ "generated_at": "2026-11-28T22:45:27Z",
  "source": "forexfactory weekly feeds, mirrored via GitHub Actions",
  "currencies": [
   "AUD",
@@ -2520,9 +2520,10 @@
    "all_day": false,
    "forecast": "4.5%",
    "previous": "-3.6%",
-   "actual": "",
+   "actual": "12.2%",
    "source": "forexfactory",
-   "feed": "thisweek"
+   "feed": "thisweek",
+   "actual_class": "better"
   },
   {
    "id": "f66d7dbc0433",
@@ -2858,5 +2859,5 @@
    "actual_class": "worse"
   }
  ],
- "actuals_updated_at": "2026-11-28T16:50:15.459939Z"
+ "actuals_updated_at": "2026-11-28T22:45:28.090269Z"
 }
