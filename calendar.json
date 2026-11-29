@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T22:45:27Z",
+ "generated_at": "2026-11-29T03:42:56Z",
  "source": "forexfactory weekly feeds, mirrored via GitHub Actions",
  "currencies": [
   "AUD",
@@ -2520,10 +2520,9 @@
    "all_day": false,
    "forecast": "4.5%",
    "previous": "-3.6%",
-   "actual": "12.2%",
+   "actual": "",
    "source": "forexfactory",
-   "feed": "thisweek",
-   "actual_class": "better"
+   "feed": "thisweek"
   },
   {
    "id": "f66d7dbc0433",
@@ -2549,10 +2548,9 @@
    "all_day": false,
    "forecast": "-29.4",
    "previous": "-30.8",
-   "actual": "-30.2",
+   "actual": "",
    "source": "forexfactory",
-   "feed": "thisweek",
-   "actual_class": "worse"
+   "feed": "thisweek"
   },
   {
    "id": "f8fda94574f8",
@@ -2564,7 +2562,7 @@
    "all_day": false,
    "forecast": "3.5%",
    "previous": "3.5%",
-   "actual": "3.6%",
+   "actual": "",
    "source": "forexfactory",
    "feed": "thisweek"
   },
@@ -2578,10 +2576,9 @@
    "all_day": false,
    "forecast": "3.2%",
    "previous": "3.1%",
-   "actual": "3.1%",
+   "actual": "",
    "source": "forexfactory",
-   "feed": "thisweek",
-   "actual_class": "worse"
+   "feed": "thisweek"
   },
   {
    "id": "8ba72073b522",
@@ -2677,10 +2674,9 @@
    "all_day": false,
    "forecast": "3.0%",
    "previous": "2.6%",
-   "actual": "2.9%",
+   "actual": "",
    "source": "forexfactory",
-   "feed": "thisweek",
-   "actual_class": "worse"
+   "feed": "thisweek"
   },
   {
    "id": "6ebfd91c6a26",
@@ -2859,5 +2855,5 @@
    "actual_class": "worse"
   }
  ],
- "actuals_updated_at": "2026-11-28T22:45:28.090269Z"
+ "actuals_updated_at": "2026-11-29T03:42:56.878516Z"
 }
