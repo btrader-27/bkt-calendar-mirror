@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T13:18:11Z",
+ "generated_at": "2026-11-29T21:43:14Z",
  "source": "forexfactory weekly feeds, mirrored via GitHub Actions",
  "currencies": [
   "AUD",
@@ -16,30 +16,16 @@
   "thisweek"
  ],
  "feeds_failed": [],
- "count": 301,
+ "count": 300,
  "count_by_impact": {
-  "low": 230,
+  "low": 229,
   "high": 28,
   "medium": 41,
   "holiday": 2
  },
- "first_instant": "2026-11-15T21:30:00Z",
+ "first_instant": "2026-11-15T23:50:00Z",
  "last_instant": "2026-12-04T15:30:00Z",
  "events": [
-  {
-   "id": "a84753d2af99",
-   "ccy": "NZD",
-   "title": "BusinessNZ Services Index",
-   "impact": "low",
-   "instant": "2026-11-15T21:30:00Z",
-   "local_date": "2026-11-15",
-   "all_day": false,
-   "forecast": "",
-   "previous": "50.9",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
   {
    "id": "9283c9dcd2d5",
    "ccy": "JPY",
