@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T21:43:14Z",
+ "generated_at": "2026-11-30T03:23:19Z",
  "source": "forexfactory weekly feeds, mirrored via GitHub Actions",
  "currencies": [
   "AUD",
@@ -16,58 +16,16 @@
   "thisweek"
  ],
  "feeds_failed": [],
- "count": 300,
+ "count": 297,
  "count_by_impact": {
-  "low": 229,
+  "low": 226,
   "high": 28,
   "medium": 41,
   "holiday": 2
  },
- "first_instant": "2026-11-15T23:50:00Z",
+ "first_instant": "2026-11-16T04:30:00Z",
  "last_instant": "2026-12-04T15:30:00Z",
  "events": [
-  {
-   "id": "9283c9dcd2d5",
-   "ccy": "JPY",
-   "title": "Prelim GDP Price Index y/y",
-   "impact": "low",
-   "instant": "2026-11-15T23:50:00Z",
-   "local_date": "2026-11-15",
-   "all_day": false,
-   "forecast": "2.6%",
-   "previous": "2.6%",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "befa44d5dd7d",
-   "ccy": "JPY",
-   "title": "Prelim GDP q/q",
-   "impact": "low",
-   "instant": "2026-11-15T23:50:00Z",
-   "local_date": "2026-11-15",
-   "all_day": false,
-   "forecast": "0.1%",
-   "previous": "0.3%",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "80cb06a246f1",
-   "ccy": "GBP",
-   "title": "Rightmove HPI m/m",
-   "impact": "low",
-   "instant": "2026-11-16T00:01:00Z",
-   "local_date": "2026-11-15",
-   "all_day": false,
-   "forecast": "",
-   "previous": "1.0%",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
   {
    "id": "eab943dd655c",
    "ccy": "JPY",
@@ -2850,9 +2808,10 @@
    "all_day": false,
    "forecast": "2.0%",
    "previous": "2.2%",
-   "actual": "",
+   "actual": "-1.6%",
    "source": "forexfactory",
-   "feed": "thisweek"
+   "feed": "thisweek",
+   "actual_class": "worse"
   },
   {
    "id": "c29d7b69d273",
@@ -2864,9 +2823,10 @@
    "all_day": false,
    "forecast": "2.7%",
    "previous": "2.3%",
-   "actual": "",
+   "actual": "3.6%",
    "source": "forexfactory",
-   "feed": "thisweek"
+   "feed": "thisweek",
+   "actual_class": "better"
   },
   {
    "id": "e9fd94f5b6ae",
@@ -2878,7 +2838,7 @@
    "all_day": false,
    "forecast": "",
    "previous": "0.5%",
-   "actual": "",
+   "actual": "-0.3%",
    "source": "forexfactory",
    "feed": "thisweek"
   },
@@ -2892,7 +2852,7 @@
    "all_day": false,
    "forecast": "",
    "previous": "52.5",
-   "actual": "",
+   "actual": "57.0",
    "source": "forexfactory",
    "feed": "thisweek"
   },
@@ -2906,7 +2866,7 @@
    "all_day": false,
    "forecast": "1.4%",
    "previous": "1.8%",
-   "actual": "",
+   "actual": "1.5%",
    "source": "forexfactory",
    "feed": "thisweek"
   },
@@ -2920,9 +2880,10 @@
    "all_day": false,
    "forecast": "0.3%",
    "previous": "0.6%",
-   "actual": "",
+   "actual": "0.1%",
    "source": "forexfactory",
-   "feed": "thisweek"
+   "feed": "thisweek",
+   "actual_class": "worse"
   },
   {
    "id": "9f26412d5e58",
@@ -2934,9 +2895,10 @@
    "all_day": false,
    "forecast": "0.5%",
    "previous": "0.6%",
-   "actual": "",
+   "actual": "0.4%",
    "source": "forexfactory",
-   "feed": "thisweek"
+   "feed": "thisweek",
+   "actual_class": "worse"
   },
   {
    "id": "8646c9aa2cff",
@@ -4240,5 +4202,6 @@
    "source": "forexfactory",
    "feed": "thisweek"
   }
- ]
+ ],
+ "actuals_updated_at": "2026-11-30T03:23:19.879847Z"
 }
