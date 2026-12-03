@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T04:22:31Z",
+ "generated_at": "2026-12-03T04:55:30Z",
  "source": "forexfactory weekly feeds, mirrored via GitHub Actions",
  "currencies": [
   "AUD",
@@ -16,422 +16,16 @@
   "thisweek"
  ],
  "feeds_failed": [],
- "count": 248,
+ "count": 219,
  "count_by_impact": {
-  "high": 20,
-  "low": 188,
-  "medium": 38,
-  "holiday": 2
+  "low": 168,
+  "medium": 34,
+  "holiday": 2,
+  "high": 15
  },
- "first_instant": "2026-11-18T07:00:00Z",
+ "first_instant": "2026-11-19T09:00:00Z",
  "last_instant": "2026-12-04T15:30:00Z",
  "events": [
-  {
-   "id": "dba1e83b828f",
-   "ccy": "GBP",
-   "title": "CPI y/y",
-   "impact": "high",
-   "instant": "2026-11-18T07:00:00Z",
-   "local_date": "2026-11-18",
-   "all_day": false,
-   "forecast": "3.6%",
-   "previous": "3.5%",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "fcac48768888",
-   "ccy": "GBP",
-   "title": "Core CPI y/y",
-   "impact": "low",
-   "instant": "2026-11-18T07:00:00Z",
-   "local_date": "2026-11-18",
-   "all_day": false,
-   "forecast": "2.8%",
-   "previous": "2.8%",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "9d5bec50c7fc",
-   "ccy": "GBP",
-   "title": "PPI Input m/m",
-   "impact": "low",
-   "instant": "2026-11-18T07:00:00Z",
-   "local_date": "2026-11-18",
-   "all_day": false,
-   "forecast": "0.8%",
-   "previous": "1.5%",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "f381475ab27e",
-   "ccy": "GBP",
-   "title": "PPI Output m/m",
-   "impact": "low",
-   "instant": "2026-11-18T07:00:00Z",
-   "local_date": "2026-11-18",
-   "all_day": false,
-   "forecast": "0.6%",
-   "previous": "0.8%",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "086da3df71bc",
-   "ccy": "GBP",
-   "title": "RPI y/y",
-   "impact": "low",
-   "instant": "2026-11-18T07:00:00Z",
-   "local_date": "2026-11-18",
-   "all_day": false,
-   "forecast": "4.1%",
-   "previous": "3.9%",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "1958afb6c4a4",
-   "ccy": "GBP",
-   "title": "BOE Gov Bailey Speaks",
-   "impact": "medium",
-   "instant": "2026-11-18T07:30:00Z",
-   "local_date": "2026-11-18",
-   "all_day": false,
-   "forecast": "",
-   "previous": "",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "80adc2474595",
-   "ccy": "EUR",
-   "title": "ECB Financial Stability Review",
-   "impact": "medium",
-   "instant": "2026-11-18T09:00:00Z",
-   "local_date": "2026-11-18",
-   "all_day": false,
-   "forecast": "",
-   "previous": "",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "0436fcedd30c",
-   "ccy": "GBP",
-   "title": "HPI y/y",
-   "impact": "low",
-   "instant": "2026-11-18T09:30:00Z",
-   "local_date": "2026-11-18",
-   "all_day": false,
-   "forecast": "0.7%",
-   "previous": "0.9%",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "1f120f644991",
-   "ccy": "EUR",
-   "title": "Final CPI y/y",
-   "impact": "low",
-   "instant": "2026-11-18T10:00:00Z",
-   "local_date": "2026-11-18",
-   "all_day": false,
-   "forecast": "4.0%",
-   "previous": "4.0%",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "a97ac1cc4002",
-   "ccy": "EUR",
-   "title": "Final Core CPI y/y",
-   "impact": "low",
-   "instant": "2026-11-18T10:00:00Z",
-   "local_date": "2026-11-18",
-   "all_day": false,
-   "forecast": "2.5%",
-   "previous": "2.5%",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "e3a83951d57e",
-   "ccy": "CAD",
-   "title": "NHPI m/m",
-   "impact": "low",
-   "instant": "2026-11-18T13:30:00Z",
-   "local_date": "2026-11-18",
-   "all_day": false,
-   "forecast": "0.1%",
-   "previous": "-0.2%",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "bb31dde648c9",
-   "ccy": "USD",
-   "title": "Building Permits",
-   "impact": "low",
-   "instant": "2026-11-18T13:30:00Z",
-   "local_date": "2026-11-18",
-   "all_day": false,
-   "forecast": "1.38M",
-   "previous": "1.40M",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "2028256a6bd3",
-   "ccy": "USD",
-   "title": "Housing Starts",
-   "impact": "low",
-   "instant": "2026-11-18T13:30:00Z",
-   "local_date": "2026-11-18",
-   "all_day": false,
-   "forecast": "1.25M",
-   "previous": "1.22M",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "ced9a1f9e59e",
-   "ccy": "EUR",
-   "title": "ECB President Lagarde Speaks",
-   "impact": "medium",
-   "instant": "2026-11-18T14:25:00Z",
-   "local_date": "2026-11-18",
-   "all_day": false,
-   "forecast": "",
-   "previous": "",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "801b3cf1e786",
-   "ccy": "GBP",
-   "title": "BOE Gov Bailey Speaks",
-   "impact": "high",
-   "instant": "2026-11-18T15:00:00Z",
-   "local_date": "2026-11-18",
-   "all_day": false,
-   "forecast": "",
-   "previous": "",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "a461bb20f796",
-   "ccy": "USD",
-   "title": "Pending Home Sales m/m",
-   "impact": "low",
-   "instant": "2026-11-18T15:00:00Z",
-   "local_date": "2026-11-18",
-   "all_day": false,
-   "forecast": "-2.0%",
-   "previous": "-7.3%",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "2215cd40e022",
-   "ccy": "USD",
-   "title": "Crude Oil Inventories",
-   "impact": "low",
-   "instant": "2026-11-18T15:30:00Z",
-   "local_date": "2026-11-18",
-   "all_day": false,
-   "forecast": "0.4M",
-   "previous": "4.7M",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "e514c04611a7",
-   "ccy": "USD",
-   "title": "FOMC Member Daly Speaks",
-   "impact": "low",
-   "instant": "2026-11-18T17:15:00Z",
-   "local_date": "2026-11-18",
-   "all_day": false,
-   "forecast": "",
-   "previous": "",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "0d337903a06f",
-   "ccy": "CAD",
-   "title": "Gov Council Member Gravelle Speaks",
-   "impact": "low",
-   "instant": "2026-11-18T17:30:00Z",
-   "local_date": "2026-11-18",
-   "all_day": false,
-   "forecast": "",
-   "previous": "",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "22bcbd712190",
-   "ccy": "NZD",
-   "title": "RBNZ Gov Breman Speaks",
-   "impact": "medium",
-   "instant": "2026-11-18T18:00:00Z",
-   "local_date": "2026-11-18",
-   "all_day": false,
-   "forecast": "",
-   "previous": "",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "650f747144d0",
-   "ccy": "USD",
-   "title": "FOMC Member Barr Speaks",
-   "impact": "low",
-   "instant": "2026-11-18T18:35:00Z",
-   "local_date": "2026-11-18",
-   "all_day": false,
-   "forecast": "",
-   "previous": "",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "a4b57205c2ab",
-   "ccy": "USD",
-   "title": "FOMC Meeting Minutes",
-   "impact": "high",
-   "instant": "2026-11-18T19:00:00Z",
-   "local_date": "2026-11-18",
-   "all_day": false,
-   "forecast": "",
-   "previous": "",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "3a238e354193",
-   "ccy": "USD",
-   "title": "FOMC Member Williams Speaks",
-   "impact": "low",
-   "instant": "2026-11-18T19:30:00Z",
-   "local_date": "2026-11-18",
-   "all_day": false,
-   "forecast": "",
-   "previous": "",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "f2678d8711fd",
-   "ccy": "USD",
-   "title": "TIC Long-Term Purchases",
-   "impact": "low",
-   "instant": "2026-11-18T21:00:00Z",
-   "local_date": "2026-11-18",
-   "all_day": false,
-   "forecast": "160.7B",
-   "previous": "279.2B",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "2278bd2beb73",
-   "ccy": "USD",
-   "title": "FOMC Member Kashkari Speaks",
-   "impact": "low",
-   "instant": "2026-11-18T21:15:00Z",
-   "local_date": "2026-11-18",
-   "all_day": false,
-   "forecast": "",
-   "previous": "",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "25724abc932b",
-   "ccy": "NZD",
-   "title": "Trade Balance",
-   "impact": "low",
-   "instant": "2026-11-18T21:45:00Z",
-   "local_date": "2026-11-18",
-   "all_day": false,
-   "forecast": "-1650M",
-   "previous": "-1971M",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "7d95f942795f",
-   "ccy": "JPY",
-   "title": "Core Machinery Orders m/m",
-   "impact": "low",
-   "instant": "2026-11-18T23:50:00Z",
-   "local_date": "2026-11-18",
-   "all_day": false,
-   "forecast": "1.3%",
-   "previous": "5.2%",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "9f0a124f1f5d",
-   "ccy": "AUD",
-   "title": "Employment Change",
-   "impact": "high",
-   "instant": "2026-11-19T00:30:00Z",
-   "local_date": "2026-11-18",
-   "all_day": false,
-   "forecast": "25.5K",
-   "previous": "-39.3K",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "b007adb8d3c3",
-   "ccy": "AUD",
-   "title": "Unemployment Rate",
-   "impact": "high",
-   "instant": "2026-11-19T00:30:00Z",
-   "local_date": "2026-11-18",
-   "all_day": false,
-   "forecast": "4.7%",
-   "previous": "4.7%",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
   {
    "id": "534cbd60fbef",
    "ccy": "EUR",
@@ -2234,10 +1828,9 @@
    "all_day": false,
    "forecast": "0.2%",
    "previous": "1.9%",
-   "actual": "-0.1%",
+   "actual": "",
    "source": "forexfactory",
-   "feed": "thisweek",
-   "actual_class": "worse"
+   "feed": "thisweek"
   },
   {
    "id": "27bb856915a6",
@@ -2249,10 +1842,9 @@
    "all_day": false,
    "forecast": "107.9",
    "previous": "107.6",
-   "actual": "106.1",
+   "actual": "",
    "source": "forexfactory",
-   "feed": "thisweek",
-   "actual_class": "worse"
+   "feed": "thisweek"
   },
   {
    "id": "d3dadb528047",
@@ -2264,7 +1856,7 @@
    "all_day": false,
    "forecast": "0.2%",
    "previous": "0.1%",
-   "actual": "0.2%",
+   "actual": "",
    "source": "forexfactory",
    "feed": "thisweek"
   },
@@ -2278,7 +1870,7 @@
    "all_day": false,
    "forecast": "53K",
    "previous": "53K",
-   "actual": "54K",
+   "actual": "",
    "source": "forexfactory",
    "feed": "thisweek"
   },
@@ -2307,10 +1899,9 @@
    "all_day": false,
    "forecast": "5.6B",
    "previous": "5.8B",
-   "actual": "5.9B",
+   "actual": "",
    "source": "forexfactory",
-   "feed": "thisweek",
-   "actual_class": "better"
+   "feed": "thisweek"
   },
   {
    "id": "5706aa222c3f",
@@ -2322,10 +1913,9 @@
    "all_day": false,
    "forecast": "-0.2%",
    "previous": "0.9%",
-   "actual": "-0.3%",
+   "actual": "",
    "source": "forexfactory",
-   "feed": "thisweek",
-   "actual_class": "worse"
+   "feed": "thisweek"
   },
   {
    "id": "0eecdb241987",
@@ -2337,10 +1927,9 @@
    "all_day": false,
    "forecast": "-0.1%",
    "previous": "0.0%",
-   "actual": "-0.3%",
+   "actual": "",
    "source": "forexfactory",
-   "feed": "thisweek",
-   "actual_class": "worse"
+   "feed": "thisweek"
   },
   {
    "id": "e80899f6da75",
@@ -2366,10 +1955,9 @@
    "all_day": false,
    "forecast": "54.2",
    "previous": "55.3",
-   "actual": "57.4",
+   "actual": "",
    "source": "forexfactory",
-   "feed": "thisweek",
-   "actual_class": "better"
+   "feed": "thisweek"
   },
   {
    "id": "470882413eb1",
@@ -2395,7 +1983,7 @@
    "all_day": false,
    "forecast": "2.4%",
    "previous": "2.4%",
-   "actual": "2.4%",
+   "actual": "",
    "source": "forexfactory",
    "feed": "thisweek"
   },
@@ -2409,10 +1997,9 @@
    "all_day": false,
    "forecast": "4.2%",
    "previous": "1.6%",
-   "actual": "5.4%",
+   "actual": "",
    "source": "forexfactory",
-   "feed": "thisweek",
-   "actual_class": "better"
+   "feed": "thisweek"
   },
   {
    "id": "451efaa948f5",
@@ -2424,7 +2011,7 @@
    "all_day": false,
    "forecast": "2.3%",
    "previous": "2.1%",
-   "actual": "2.2%",
+   "actual": "",
    "source": "forexfactory",
    "feed": "thisweek"
   },
@@ -2438,10 +2025,9 @@
    "all_day": false,
    "forecast": "-3.8%",
    "previous": "5.1%",
-   "actual": "-1.1%",
+   "actual": "",
    "source": "forexfactory",
-   "feed": "thisweek",
-   "actual_class": "better"
+   "feed": "thisweek"
   },
   {
    "id": "dc49cc3135c8",
@@ -2453,10 +2039,9 @@
    "all_day": false,
    "forecast": "-25.5B",
    "previous": "-27.2B",
-   "actual": "-37.7B",
+   "actual": "",
    "source": "forexfactory",
-   "feed": "thisweek",
-   "actual_class": "worse"
+   "feed": "thisweek"
   },
   {
    "id": "dfb5fcbcac7f",
@@ -2468,7 +2053,7 @@
    "all_day": false,
    "forecast": "53.7",
    "previous": "53.7",
-   "actual": "53.6",
+   "actual": "",
    "source": "forexfactory",
    "feed": "thisweek"
   },
@@ -2482,7 +2067,7 @@
    "all_day": false,
    "forecast": "",
    "previous": "12.5%",
-   "actual": "8.1%",
+   "actual": "",
    "source": "forexfactory",
    "feed": "thisweek"
   },
@@ -2496,7 +2081,7 @@
    "all_day": false,
    "forecast": "-0.2%",
    "previous": "0.0%",
-   "actual": "-0.2%",
+   "actual": "",
    "source": "forexfactory",
    "feed": "thisweek"
   },
@@ -2510,10 +2095,9 @@
    "all_day": false,
    "forecast": "1.8%",
    "previous": "1.6%",
-   "actual": "3.8%",
+   "actual": "",
    "source": "forexfactory",
-   "feed": "thisweek",
-   "actual_class": "better"
+   "feed": "thisweek"
   },
   {
    "id": "d4e1b7c6601f",
@@ -2539,7 +2123,7 @@
    "all_day": false,
    "forecast": "52.5",
    "previous": "52.2",
-   "actual": "52.3",
+   "actual": "",
    "source": "forexfactory",
    "feed": "thisweek"
   },
@@ -2553,10 +2137,9 @@
    "all_day": false,
    "forecast": "56.2",
    "previous": "56.7",
-   "actual": "56.7",
+   "actual": "",
    "source": "forexfactory",
-   "feed": "thisweek",
-   "actual_class": "better"
+   "feed": "thisweek"
   },
   {
    "id": "072d422052f8",
@@ -2568,10 +2151,9 @@
    "all_day": false,
    "forecast": "50.0",
    "previous": "49.4",
-   "actual": "50.6",
+   "actual": "",
    "source": "forexfactory",
-   "feed": "thisweek",
-   "actual_class": "better"
+   "feed": "thisweek"
   },
   {
    "id": "bbc5b95ec67c",
@@ -2583,7 +2165,7 @@
    "all_day": false,
    "forecast": "47.9",
    "previous": "47.9",
-   "actual": "47.6",
+   "actual": "",
    "source": "forexfactory",
    "feed": "thisweek"
   },
@@ -2597,7 +2179,7 @@
    "all_day": false,
    "forecast": "55.0",
    "previous": "55.0",
-   "actual": "55.1",
+   "actual": "",
    "source": "forexfactory",
    "feed": "thisweek"
   },
@@ -2625,7 +2207,7 @@
    "all_day": false,
    "forecast": "52.9",
    "previous": "52.9",
-   "actual": "53.0",
+   "actual": "",
    "source": "forexfactory",
    "feed": "thisweek"
   },
@@ -2639,7 +2221,7 @@
    "all_day": false,
    "forecast": "52.7",
    "previous": "52.7",
-   "actual": "53.0",
+   "actual": "",
    "source": "forexfactory",
    "feed": "thisweek"
   },
@@ -2653,10 +2235,9 @@
    "all_day": false,
    "forecast": "3.8%",
    "previous": "4.0%",
-   "actual": "3.7%",
+   "actual": "",
    "source": "forexfactory",
-   "feed": "thisweek",
-   "actual_class": "worse"
+   "feed": "thisweek"
   },
   {
    "id": "7d663123aade",
@@ -2668,10 +2249,9 @@
    "all_day": false,
    "forecast": "2.6%",
    "previous": "2.5%",
-   "actual": "2.4%",
+   "actual": "",
    "source": "forexfactory",
-   "feed": "thisweek",
-   "actual_class": "worse"
+   "feed": "thisweek"
   },
   {
    "id": "274f17d74768",
@@ -2697,7 +2277,7 @@
    "all_day": false,
    "forecast": "",
    "previous": "0.0%",
-   "actual": "-3.6%",
+   "actual": "",
    "source": "forexfactory",
    "feed": "thisweek"
   },
@@ -2711,7 +2291,7 @@
    "all_day": false,
    "forecast": "",
    "previous": "49.6",
-   "actual": "50.1",
+   "actual": "",
    "source": "forexfactory",
    "feed": "thisweek"
   },
@@ -2725,10 +2305,9 @@
    "all_day": false,
    "forecast": "54.5",
    "previous": "54.5",
-   "actual": "53.8",
+   "actual": "",
    "source": "forexfactory",
-   "feed": "thisweek",
-   "actual_class": "worse"
+   "feed": "thisweek"
   },
   {
    "id": "7ecce0ae8fdd",
@@ -2740,10 +2319,9 @@
    "all_day": false,
    "forecast": "0.7%",
    "previous": "-1.9%",
-   "actual": "1.7%",
+   "actual": "",
    "source": "forexfactory",
-   "feed": "thisweek",
-   "actual_class": "better"
+   "feed": "thisweek"
   },
   {
    "id": "0a38454f24b7",
@@ -2769,10 +2347,9 @@
    "all_day": false,
    "forecast": "55.0",
    "previous": "55.5",
-   "actual": "55.4",
+   "actual": "",
    "source": "forexfactory",
-   "feed": "thisweek",
-   "actual_class": "better"
+   "feed": "thisweek"
   },
   {
    "id": "57d527e387d0",
@@ -2784,10 +2361,9 @@
    "all_day": false,
    "forecast": "71.4",
    "previous": "75.2",
-   "actual": "70.2",
+   "actual": "",
    "source": "forexfactory",
-   "feed": "thisweek",
-   "actual_class": "worse"
+   "feed": "thisweek"
   },
   {
    "id": "d4483d1581ab",
@@ -2799,10 +2375,9 @@
    "all_day": false,
    "forecast": "7.44M",
    "previous": "7.52M",
-   "actual": "7.74M",
+   "actual": "",
    "source": "forexfactory",
-   "feed": "thisweek",
-   "actual_class": "better"
+   "feed": "thisweek"
   },
   {
    "id": "bf53731a153c",
@@ -2814,10 +2389,9 @@
    "all_day": false,
    "forecast": "49.3",
    "previous": "48.5",
-   "actual": "45.4",
+   "actual": "",
    "source": "forexfactory",
-   "feed": "thisweek",
-   "actual_class": "worse"
+   "feed": "thisweek"
   },
   {
    "id": "d203f7c67c6c",
@@ -2844,7 +2418,7 @@
    "all_day": false,
    "forecast": "15.8M",
    "previous": "15.5M",
-   "actual": "15.7M",
+   "actual": "",
    "source": "forexfactory",
    "feed": "thisweek"
   },
@@ -2886,7 +2460,7 @@
    "all_day": false,
    "forecast": "",
    "previous": "-7.9%",
-   "actual": "-1.1%",
+   "actual": "",
    "source": "forexfactory",
    "feed": "thisweek"
   },
@@ -2900,10 +2474,9 @@
    "all_day": false,
    "forecast": "3.1%",
    "previous": "-9.0%",
-   "actual": "0.2%",
+   "actual": "",
    "source": "forexfactory",
-   "feed": "thisweek",
-   "actual_class": "worse"
+   "feed": "thisweek"
   },
   {
    "id": "26c9dbe0456b",
@@ -2915,10 +2488,9 @@
    "all_day": false,
    "forecast": "-11.2%",
    "previous": "-13.6%",
-   "actual": "-13.4%",
+   "actual": "",
    "source": "forexfactory",
-   "feed": "thisweek",
-   "actual_class": "worse"
+   "feed": "thisweek"
   },
   {
    "id": "c1cc214940cb",
@@ -2930,10 +2502,9 @@
    "all_day": false,
    "forecast": "0.5%",
    "previous": "0.4%",
-   "actual": "0.3%",
+   "actual": "",
    "source": "forexfactory",
-   "feed": "thisweek",
-   "actual_class": "worse"
+   "feed": "thisweek"
   },
   {
    "id": "f001374c8c91",
@@ -3335,7 +2906,7 @@
    "instant": "2026-12-03T15:30:00Z",
    "local_date": "2026-12-03",
    "all_day": false,
-   "forecast": "-21B",
+   "forecast": "-22B",
    "previous": "-24B",
    "actual": "",
    "source": "forexfactory",
@@ -3537,6 +3108,5 @@
    "source": "forexfactory",
    "feed": "thisweek"
   }
- ],
- "actuals_updated_at": "2026-12-02T04:22:31.967873Z"
+ ]
 }
