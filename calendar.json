@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T14:44:01Z",
+ "generated_at": "2026-12-04T22:28:45Z",
  "source": "forexfactory weekly feeds, mirrored via GitHub Actions",
  "currencies": [
   "AUD",
@@ -16,87 +16,16 @@
   "thisweek"
  ],
  "feeds_failed": [],
- "count": 189,
+ "count": 184,
  "count_by_impact": {
-  "low": 143,
-  "medium": 29,
+  "low": 141,
   "holiday": 2,
+  "medium": 26,
   "high": 15
  },
- "first_instant": "2026-11-20T15:00:00Z",
+ "first_instant": "2026-11-22T21:45:00Z",
  "last_instant": "2026-12-04T15:30:00Z",
  "events": [
-  {
-   "id": "87675adfb899",
-   "ccy": "EUR",
-   "title": "Consumer Confidence",
-   "impact": "low",
-   "instant": "2026-11-20T15:00:00Z",
-   "local_date": "2026-11-20",
-   "all_day": false,
-   "forecast": "-18",
-   "previous": "-18",
-   "actual": "-17",
-   "source": "forexfactory",
-   "feed": "thisweek",
-   "actual_class": "better"
-  },
-  {
-   "id": "d79171fa9319",
-   "ccy": "USD",
-   "title": "Revised UoM Consumer Sentiment",
-   "impact": "medium",
-   "instant": "2026-11-20T15:00:00Z",
-   "local_date": "2026-11-20",
-   "all_day": false,
-   "forecast": "51.7",
-   "previous": "51.0",
-   "actual": "51.5",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "e77266fb3eef",
-   "ccy": "USD",
-   "title": "Revised UoM Inflation Expectations",
-   "impact": "medium",
-   "instant": "2026-11-20T15:00:00Z",
-   "local_date": "2026-11-20",
-   "all_day": false,
-   "forecast": "",
-   "previous": "4.3%",
-   "actual": "3.7%",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "0c508a1f5d0f",
-   "ccy": "USD",
-   "title": "President Trump Speaks",
-   "impact": "medium",
-   "instant": "2026-11-20T17:00:00Z",
-   "local_date": "2026-11-20",
-   "all_day": false,
-   "forecast": "",
-   "previous": "",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "eabfa655b304",
-   "ccy": "USD",
-   "title": "FOMC Member Cook Speaks",
-   "impact": "low",
-   "instant": "2026-11-20T17:15:00Z",
-   "local_date": "2026-11-20",
-   "all_day": false,
-   "forecast": "",
-   "previous": "",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
   {
    "id": "d422422ced29",
    "ccy": "NZD",
