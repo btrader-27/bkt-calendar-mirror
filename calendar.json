@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T20:25:40Z",
+ "generated_at": "2026-12-07T02:30:00Z",
  "source": "forexfactory weekly feeds, mirrored via GitHub Actions",
  "currencies": [
   "AUD",
@@ -16,86 +16,16 @@
   "thisweek"
  ],
  "feeds_failed": [],
- "count": 281,
+ "count": 278,
  "count_by_impact": {
-  "low": 211,
-  "holiday": 3,
   "medium": 29,
-  "high": 38
+  "low": 209,
+  "high": 38,
+  "holiday": 2
  },
- "first_instant": "2026-11-22T21:45:00Z",
+ "first_instant": "2026-11-23T08:15:00Z",
  "last_instant": "2026-12-11T19:15:00Z",
  "events": [
-  {
-   "id": "d422422ced29",
-   "ccy": "NZD",
-   "title": "Core Retail Sales q/q",
-   "impact": "low",
-   "instant": "2026-11-22T21:45:00Z",
-   "local_date": "2026-11-22",
-   "all_day": false,
-   "forecast": "0.8%",
-   "previous": "0.7%",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "e4f16e955f81",
-   "ccy": "NZD",
-   "title": "Retail Sales q/q",
-   "impact": "low",
-   "instant": "2026-11-22T21:45:00Z",
-   "local_date": "2026-11-22",
-   "all_day": false,
-   "forecast": "0.5%",
-   "previous": "-0.5%",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "01363021ef46",
-   "ccy": "AUD",
-   "title": "Flash Manufacturing PMI",
-   "impact": "low",
-   "instant": "2026-11-22T22:00:00Z",
-   "local_date": "2026-11-22",
-   "all_day": false,
-   "forecast": "",
-   "previous": "49.7",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "d0419f951464",
-   "ccy": "AUD",
-   "title": "Flash Services PMI",
-   "impact": "low",
-   "instant": "2026-11-22T22:00:00Z",
-   "local_date": "2026-11-22",
-   "all_day": false,
-   "forecast": "",
-   "previous": "47.8",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "c0c8164e512a",
-   "ccy": "JPY",
-   "title": "Bank Holiday",
-   "impact": "holiday",
-   "instant": "2026-11-23T00:00:00Z",
-   "local_date": "2026-11-22",
-   "all_day": true,
-   "forecast": "",
-   "previous": "",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
   {
    "id": "2e31412e9226",
    "ccy": "EUR",
@@ -2608,6 +2538,34 @@
    "all_day": false,
    "forecast": "",
    "previous": "",
+   "actual": "",
+   "source": "forexfactory",
+   "feed": "thisweek"
+  },
+  {
+   "id": "a0d8d3fd5e30",
+   "ccy": "AUD",
+   "title": "ANZ Job Advertisements m/m",
+   "impact": "low",
+   "instant": "2026-12-07T00:29:00Z",
+   "local_date": "2026-12-06",
+   "all_day": false,
+   "forecast": "",
+   "previous": "2.2%",
+   "actual": "",
+   "source": "forexfactory",
+   "feed": "thisweek"
+  },
+  {
+   "id": "6dc2ba22c293",
+   "ccy": "AUD",
+   "title": "ANZ Job Advertisements m/m",
+   "impact": "low",
+   "instant": "2026-12-07T00:30:00Z",
+   "local_date": "2026-12-06",
+   "all_day": false,
+   "forecast": "",
+   "previous": "4.1%",
    "actual": "",
    "source": "forexfactory",
    "feed": "thisweek"
