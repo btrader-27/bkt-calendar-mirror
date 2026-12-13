@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T10:47:24Z",
+ "generated_at": "2026-12-13T11:47:25Z",
  "source": "forexfactory weekly feeds, mirrored via GitHub Actions",
  "currencies": [
   "AUD",
@@ -16,30 +16,16 @@
   "thisweek"
  ],
  "feeds_failed": [],
- "count": 334,
+ "count": 333,
  "count_by_impact": {
-  "medium": 32,
   "low": 247,
   "high": 54,
+  "medium": 31,
   "holiday": 1
  },
- "first_instant": "2026-11-29T11:15:00Z",
+ "first_instant": "2026-11-29T23:50:00Z",
  "last_instant": "2026-12-18T15:00:00Z",
  "events": [
-  {
-   "id": "cc846619821d",
-   "ccy": "EUR",
-   "title": "Spanish Parliamentary Election",
-   "impact": "medium",
-   "instant": "2026-11-29T11:15:00Z",
-   "local_date": "2026-11-29",
-   "all_day": false,
-   "forecast": "",
-   "previous": "",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
   {
    "id": "fe19258e953c",
    "ccy": "JPY",
