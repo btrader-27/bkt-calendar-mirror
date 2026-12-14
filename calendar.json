@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T08:47:27Z",
+ "generated_at": "2026-12-14T09:47:25Z",
  "source": "forexfactory weekly feeds, mirrored via GitHub Actions",
  "currencies": [
   "AUD",
@@ -16,73 +16,16 @@
   "thisweek"
  ],
  "feeds_failed": [],
- "count": 319,
+ "count": 315,
  "count_by_impact": {
-  "low": 235,
+  "low": 231,
   "high": 53,
   "medium": 30,
   "holiday": 1
  },
- "first_instant": "2026-11-30T09:30:00Z",
+ "first_instant": "2026-11-30T10:00:00Z",
  "last_instant": "2026-12-18T15:00:00Z",
  "events": [
-  {
-   "id": "d3dadb528047",
-   "ccy": "GBP",
-   "title": "M4 Money Supply m/m",
-   "impact": "low",
-   "instant": "2026-11-30T09:30:00Z",
-   "local_date": "2026-11-30",
-   "all_day": false,
-   "forecast": "0.2%",
-   "previous": "0.1%",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "c866703ca3f1",
-   "ccy": "GBP",
-   "title": "Mortgage Approvals",
-   "impact": "low",
-   "instant": "2026-11-30T09:30:00Z",
-   "local_date": "2026-11-30",
-   "all_day": false,
-   "forecast": "53K",
-   "previous": "53K",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "af82ef9c8608",
-   "ccy": "GBP",
-   "title": "Net Lending to Individuals m/m",
-   "impact": "low",
-   "instant": "2026-11-30T09:30:00Z",
-   "local_date": "2026-11-30",
-   "all_day": false,
-   "forecast": "5.6B",
-   "previous": "5.8B",
-   "actual": "5.9B",
-   "source": "forexfactory",
-   "feed": "thisweek",
-   "actual_class": "better"
-  },
-  {
-   "id": "430b55063c49",
-   "ccy": "GBP",
-   "title": "Net Lending to Individuals m/m",
-   "impact": "low",
-   "instant": "2026-11-30T09:32:00Z",
-   "local_date": "2026-11-30",
-   "all_day": false,
-   "forecast": "5.6B",
-   "previous": "5.8B",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
   {
    "id": "5706aa222c3f",
    "ccy": "EUR",
