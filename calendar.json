@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T12:47:25Z",
+ "generated_at": "2026-12-14T13:47:24Z",
  "source": "forexfactory weekly feeds, mirrored via GitHub Actions",
  "currencies": [
   "AUD",
@@ -16,30 +16,16 @@
   "thisweek"
  ],
  "feeds_failed": [],
- "count": 314,
+ "count": 313,
  "count_by_impact": {
-  "high": 53,
   "medium": 30,
   "low": 230,
+  "high": 52,
   "holiday": 1
  },
- "first_instant": "2026-11-30T13:30:00Z",
+ "first_instant": "2026-11-30T14:30:00Z",
  "last_instant": "2026-12-18T15:00:00Z",
  "events": [
-  {
-   "id": "0eecdb241987",
-   "ccy": "CAD",
-   "title": "GDP m/m",
-   "impact": "high",
-   "instant": "2026-11-30T13:30:00Z",
-   "local_date": "2026-11-30",
-   "all_day": false,
-   "forecast": "-0.1%",
-   "previous": "0.0%",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
   {
    "id": "e80899f6da75",
    "ccy": "EUR",
