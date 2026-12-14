@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T09:47:25Z",
+ "generated_at": "2026-12-14T10:47:27Z",
  "source": "forexfactory weekly feeds, mirrored via GitHub Actions",
  "currencies": [
   "AUD",
@@ -16,30 +16,16 @@
   "thisweek"
  ],
  "feeds_failed": [],
- "count": 315,
+ "count": 314,
  "count_by_impact": {
-  "low": 231,
   "high": 53,
   "medium": 30,
+  "low": 230,
   "holiday": 1
  },
- "first_instant": "2026-11-30T10:00:00Z",
+ "first_instant": "2026-11-30T13:30:00Z",
  "last_instant": "2026-12-18T15:00:00Z",
  "events": [
-  {
-   "id": "5706aa222c3f",
-   "ccy": "EUR",
-   "title": "Italian Prelim CPI m/m",
-   "impact": "low",
-   "instant": "2026-11-30T10:00:00Z",
-   "local_date": "2026-11-30",
-   "all_day": false,
-   "forecast": "-0.2%",
-   "previous": "0.9%",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
   {
    "id": "0eecdb241987",
    "ccy": "CAD",
