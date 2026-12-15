@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T23:47:26Z",
+ "generated_at": "2026-12-15T00:47:25Z",
  "source": "forexfactory weekly feeds, mirrored via GitHub Actions",
  "currencies": [
   "AUD",
@@ -16,86 +16,16 @@
   "thisweek"
  ],
  "feeds_failed": [],
- "count": 309,
+ "count": 304,
  "count_by_impact": {
-  "low": 228,
+  "low": 223,
   "high": 52,
   "medium": 28,
   "holiday": 1
  },
- "first_instant": "2026-11-30T23:50:00Z",
+ "first_instant": "2026-12-01T05:30:00Z",
  "last_instant": "2026-12-18T15:00:00Z",
  "events": [
-  {
-   "id": "4c7c65cd2278",
-   "ccy": "JPY",
-   "title": "Capital Spending q/y",
-   "impact": "low",
-   "instant": "2026-11-30T23:50:00Z",
-   "local_date": "2026-11-30",
-   "all_day": false,
-   "forecast": "4.2%",
-   "previous": "1.6%",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "451efaa948f5",
-   "ccy": "GBP",
-   "title": "BRC Shop Price Index y/y",
-   "impact": "low",
-   "instant": "2026-12-01T00:01:00Z",
-   "local_date": "2026-11-30",
-   "all_day": false,
-   "forecast": "2.3%",
-   "previous": "2.1%",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "86effcf897a1",
-   "ccy": "AUD",
-   "title": "Building Approvals m/m",
-   "impact": "low",
-   "instant": "2026-12-01T00:30:00Z",
-   "local_date": "2026-11-30",
-   "all_day": false,
-   "forecast": "-3.8%",
-   "previous": "5.1%",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "dc49cc3135c8",
-   "ccy": "AUD",
-   "title": "Current Account",
-   "impact": "low",
-   "instant": "2026-12-01T00:30:00Z",
-   "local_date": "2026-11-30",
-   "all_day": false,
-   "forecast": "-25.5B",
-   "previous": "-27.2B",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "dfb5fcbcac7f",
-   "ccy": "JPY",
-   "title": "Final Manufacturing PMI",
-   "impact": "low",
-   "instant": "2026-12-01T00:30:00Z",
-   "local_date": "2026-11-30",
-   "all_day": false,
-   "forecast": "53.7",
-   "previous": "53.7",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
   {
    "id": "63a174b315b9",
    "ccy": "AUD",
