@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T06:47:36Z",
+ "generated_at": "2026-12-15T07:47:24Z",
  "source": "forexfactory weekly feeds, mirrored via GitHub Actions",
  "currencies": [
   "AUD",
@@ -16,44 +16,16 @@
   "thisweek"
  ],
  "feeds_failed": [],
- "count": 303,
+ "count": 301,
  "count_by_impact": {
-  "low": 222,
   "high": 52,
+  "low": 220,
   "medium": 28,
   "holiday": 1
  },
- "first_instant": "2026-12-01T07:00:00Z",
+ "first_instant": "2026-12-01T08:15:00Z",
  "last_instant": "2026-12-18T15:00:00Z",
  "events": [
-  {
-   "id": "d5ed0837f47f",
-   "ccy": "GBP",
-   "title": "Nationwide HPI m/m",
-   "impact": "low",
-   "instant": "2026-12-01T07:00:00Z",
-   "local_date": "2026-12-01",
-   "all_day": false,
-   "forecast": "-0.2%",
-   "previous": "0.0%",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "d258e6aed4d7",
-   "ccy": "CHF",
-   "title": "Retail Sales y/y",
-   "impact": "low",
-   "instant": "2026-12-01T07:30:00Z",
-   "local_date": "2026-12-01",
-   "all_day": false,
-   "forecast": "1.8%",
-   "previous": "1.6%",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
   {
    "id": "d4e1b7c6601f",
    "ccy": "AUD",
