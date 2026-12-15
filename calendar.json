@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T22:47:24Z",
+ "generated_at": "2026-12-15T23:47:24Z",
  "source": "forexfactory weekly feeds, mirrored via GitHub Actions",
  "currencies": [
   "AUD",
@@ -16,9 +16,9 @@
   "thisweek"
  ],
  "feeds_failed": [],
- "count": 276,
+ "count": 277,
  "count_by_impact": {
-  "low": 200,
+  "low": 201,
   "high": 51,
   "medium": 24,
   "holiday": 1
@@ -2762,6 +2762,20 @@
    "title": "MI Leading Index m/m",
    "impact": "low",
    "instant": "2026-12-15T23:30:00Z",
+   "local_date": "2026-12-15",
+   "all_day": false,
+   "forecast": "",
+   "previous": "0.0%",
+   "actual": "",
+   "source": "forexfactory",
+   "feed": "thisweek"
+  },
+  {
+   "id": "ee3bf5967a63",
+   "ccy": "AUD",
+   "title": "MI Leading Index m/m",
+   "impact": "low",
+   "instant": "2026-12-15T23:45:00Z",
    "local_date": "2026-12-15",
    "all_day": false,
    "forecast": "",
