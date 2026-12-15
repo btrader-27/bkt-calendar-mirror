@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T09:47:24Z",
+ "generated_at": "2026-12-15T10:47:34Z",
  "source": "forexfactory weekly feeds, mirrored via GitHub Actions",
  "currencies": [
   "AUD",
@@ -16,44 +16,16 @@
   "thisweek"
  ],
  "feeds_failed": [],
- "count": 292,
+ "count": 290,
  "count_by_impact": {
-  "medium": 28,
   "low": 212,
+  "medium": 26,
   "high": 51,
   "holiday": 1
  },
- "first_instant": "2026-12-01T10:00:00Z",
+ "first_instant": "2026-12-01T12:50:00Z",
  "last_instant": "2026-12-18T15:00:00Z",
  "events": [
-  {
-   "id": "2af9223e8612",
-   "ccy": "EUR",
-   "title": "CPI Flash Estimate y/y",
-   "impact": "medium",
-   "instant": "2026-12-01T10:00:00Z",
-   "local_date": "2026-12-01",
-   "all_day": false,
-   "forecast": "3.8%",
-   "previous": "4.0%",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "7d663123aade",
-   "ccy": "EUR",
-   "title": "Core CPI Flash Estimate y/y",
-   "impact": "medium",
-   "instant": "2026-12-01T10:00:00Z",
-   "local_date": "2026-12-01",
-   "all_day": false,
-   "forecast": "2.6%",
-   "previous": "2.5%",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
   {
    "id": "274f17d74768",
    "ccy": "GBP",
