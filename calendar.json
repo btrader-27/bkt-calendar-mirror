@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T04:47:25Z",
+ "generated_at": "2026-12-15T05:47:34Z",
  "source": "forexfactory weekly feeds, mirrored via GitHub Actions",
  "currencies": [
   "AUD",
@@ -16,30 +16,16 @@
   "thisweek"
  ],
  "feeds_failed": [],
- "count": 304,
+ "count": 303,
  "count_by_impact": {
-  "low": 223,
+  "low": 222,
   "high": 52,
   "medium": 28,
   "holiday": 1
  },
- "first_instant": "2026-12-01T05:30:00Z",
+ "first_instant": "2026-12-01T07:00:00Z",
  "last_instant": "2026-12-18T15:00:00Z",
  "events": [
-  {
-   "id": "63a174b315b9",
-   "ccy": "AUD",
-   "title": "Commodity Prices y/y",
-   "impact": "low",
-   "instant": "2026-12-01T05:30:00Z",
-   "local_date": "2026-12-01",
-   "all_day": false,
-   "forecast": "",
-   "previous": "12.5%",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
   {
    "id": "d5ed0837f47f",
    "ccy": "GBP",
