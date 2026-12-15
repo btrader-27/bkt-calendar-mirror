@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T08:47:24Z",
+ "generated_at": "2026-12-15T09:47:24Z",
  "source": "forexfactory weekly feeds, mirrored via GitHub Actions",
  "currencies": [
   "AUD",
@@ -16,86 +16,16 @@
   "thisweek"
  ],
  "feeds_failed": [],
- "count": 297,
+ "count": 292,
  "count_by_impact": {
-  "low": 217,
   "medium": 28,
+  "low": 212,
   "high": 51,
   "holiday": 1
  },
- "first_instant": "2026-12-01T08:50:00Z",
+ "first_instant": "2026-12-01T10:00:00Z",
  "last_instant": "2026-12-18T15:00:00Z",
  "events": [
-  {
-   "id": "bbc5b95ec67c",
-   "ccy": "EUR",
-   "title": "French Final Manufacturing PMI",
-   "impact": "low",
-   "instant": "2026-12-01T08:50:00Z",
-   "local_date": "2026-12-01",
-   "all_day": false,
-   "forecast": "47.9",
-   "previous": "47.9",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "084cd6f4edcc",
-   "ccy": "EUR",
-   "title": "German Final Manufacturing PMI",
-   "impact": "low",
-   "instant": "2026-12-01T08:55:00Z",
-   "local_date": "2026-12-01",
-   "all_day": false,
-   "forecast": "55.0",
-   "previous": "55.0",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "0e619f956c14",
-   "ccy": "GBP",
-   "title": "MPC Member Pill Speaks",
-   "impact": "low",
-   "instant": "2026-12-01T08:55:00Z",
-   "local_date": "2026-12-01",
-   "all_day": false,
-   "forecast": "",
-   "previous": "",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "8e6543a170b1",
-   "ccy": "EUR",
-   "title": "Final Manufacturing PMI",
-   "impact": "low",
-   "instant": "2026-12-01T09:00:00Z",
-   "local_date": "2026-12-01",
-   "all_day": false,
-   "forecast": "52.9",
-   "previous": "52.9",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "cdf57776a409",
-   "ccy": "GBP",
-   "title": "Final Manufacturing PMI",
-   "impact": "low",
-   "instant": "2026-12-01T09:30:00Z",
-   "local_date": "2026-12-01",
-   "all_day": false,
-   "forecast": "52.7",
-   "previous": "52.7",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
   {
    "id": "2af9223e8612",
    "ccy": "EUR",
