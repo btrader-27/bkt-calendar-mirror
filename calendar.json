@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T07:47:36Z",
+ "generated_at": "2026-12-16T08:47:26Z",
  "source": "forexfactory weekly feeds, mirrored via GitHub Actions",
  "currencies": [
   "AUD",
@@ -16,44 +16,16 @@
   "thisweek"
  ],
  "feeds_failed": [],
- "count": 273,
+ "count": 271,
  "count_by_impact": {
-  "low": 199,
-  "medium": 24,
+  "low": 198,
+  "medium": 23,
   "high": 49,
   "holiday": 1
  },
- "first_instant": "2026-12-02T08:00:00Z",
+ "first_instant": "2026-12-02T09:00:00Z",
  "last_instant": "2026-12-18T15:00:00Z",
  "events": [
-  {
-   "id": "461006d8e6d5",
-   "ccy": "EUR",
-   "title": "Spanish Unemployment Change",
-   "impact": "low",
-   "instant": "2026-12-02T08:00:00Z",
-   "local_date": "2026-12-02",
-   "all_day": false,
-   "forecast": "14.2K",
-   "previous": "43.1K",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "48797c619dd6",
-   "ccy": "EUR",
-   "title": "ECB President Lagarde Speaks",
-   "impact": "medium",
-   "instant": "2026-12-02T08:40:00Z",
-   "local_date": "2026-12-02",
-   "all_day": false,
-   "forecast": "",
-   "previous": "",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
   {
    "id": "d840fc3f534d",
    "ccy": "EUR",
