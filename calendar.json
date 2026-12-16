@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T04:47:25Z",
+ "generated_at": "2026-12-16T05:47:25Z",
  "source": "forexfactory weekly feeds, mirrored via GitHub Actions",
  "currencies": [
   "AUD",
@@ -16,30 +16,16 @@
   "thisweek"
  ],
  "feeds_failed": [],
- "count": 276,
+ "count": 275,
  "count_by_impact": {
-  "low": 201,
   "high": 50,
+  "low": 200,
   "medium": 24,
   "holiday": 1
  },
- "first_instant": "2026-12-02T05:00:00Z",
+ "first_instant": "2026-12-02T07:30:00Z",
  "last_instant": "2026-12-18T15:00:00Z",
  "events": [
-  {
-   "id": "f001374c8c91",
-   "ccy": "JPY",
-   "title": "Consumer Confidence",
-   "impact": "low",
-   "instant": "2026-12-02T05:00:00Z",
-   "local_date": "2026-12-02",
-   "all_day": false,
-   "forecast": "34.6",
-   "previous": "35.0",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
   {
    "id": "4e93cfdf7634",
    "ccy": "CHF",
