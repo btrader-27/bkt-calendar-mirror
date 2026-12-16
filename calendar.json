@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T14:47:26Z",
+ "generated_at": "2026-12-16T15:47:26Z",
  "source": "forexfactory weekly feeds, mirrored via GitHub Actions",
  "currencies": [
   "AUD",
@@ -16,30 +16,16 @@
   "thisweek"
  ],
  "feeds_failed": [],
- "count": 267,
+ "count": 266,
  "count_by_impact": {
-  "low": 194,
+  "low": 193,
   "medium": 23,
   "high": 49,
   "holiday": 1
  },
- "first_instant": "2026-12-02T15:30:00Z",
+ "first_instant": "2026-12-03T00:00:00Z",
  "last_instant": "2026-12-18T15:00:00Z",
  "events": [
-  {
-   "id": "9952f9419fbe",
-   "ccy": "USD",
-   "title": "Crude Oil Inventories",
-   "impact": "low",
-   "instant": "2026-12-02T15:30:00Z",
-   "local_date": "2026-12-02",
-   "all_day": false,
-   "forecast": "1.0M",
-   "previous": "1.1M",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
   {
    "id": "70f562f7f4a1",
    "ccy": "NZD",
