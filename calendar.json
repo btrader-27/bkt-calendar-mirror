@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T08:47:26Z",
+ "generated_at": "2026-12-16T09:47:26Z",
  "source": "forexfactory weekly feeds, mirrored via GitHub Actions",
  "currencies": [
   "AUD",
@@ -16,30 +16,16 @@
   "thisweek"
  ],
  "feeds_failed": [],
- "count": 271,
+ "count": 270,
  "count_by_impact": {
-  "low": 198,
+  "low": 197,
   "medium": 23,
   "high": 49,
   "holiday": 1
  },
- "first_instant": "2026-12-02T09:00:00Z",
+ "first_instant": "2026-12-02T10:00:00Z",
  "last_instant": "2026-12-18T15:00:00Z",
  "events": [
-  {
-   "id": "d840fc3f534d",
-   "ccy": "EUR",
-   "title": "Italian Monthly Unemployment Rate",
-   "impact": "low",
-   "instant": "2026-12-02T09:00:00Z",
-   "local_date": "2026-12-02",
-   "all_day": false,
-   "forecast": "6.3%",
-   "previous": "6.3%",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
   {
    "id": "24f1e6ff0b20",
    "ccy": "EUR",
