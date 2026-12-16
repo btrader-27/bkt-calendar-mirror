@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T09:47:26Z",
+ "generated_at": "2026-12-16T10:47:25Z",
  "source": "forexfactory weekly feeds, mirrored via GitHub Actions",
  "currencies": [
   "AUD",
@@ -16,44 +16,16 @@
   "thisweek"
  ],
  "feeds_failed": [],
- "count": 270,
+ "count": 268,
  "count_by_impact": {
-  "low": 197,
+  "low": 195,
   "medium": 23,
   "high": 49,
   "holiday": 1
  },
- "first_instant": "2026-12-02T10:00:00Z",
+ "first_instant": "2026-12-02T13:15:00Z",
  "last_instant": "2026-12-18T15:00:00Z",
  "events": [
-  {
-   "id": "24f1e6ff0b20",
-   "ccy": "EUR",
-   "title": "Unemployment Rate",
-   "impact": "low",
-   "instant": "2026-12-02T10:00:00Z",
-   "local_date": "2026-12-02",
-   "all_day": false,
-   "forecast": "6.5%",
-   "previous": "6.5%",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "177d6632b608",
-   "ccy": "GBP",
-   "title": "MPC Member Mann Speaks",
-   "impact": "low",
-   "instant": "2026-12-02T10:05:00Z",
-   "local_date": "2026-12-02",
-   "all_day": false,
-   "forecast": "",
-   "previous": "",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
   {
    "id": "8ebd318323d7",
    "ccy": "USD",
