@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T12:47:27Z",
+ "generated_at": "2026-12-16T13:47:26Z",
  "source": "forexfactory weekly feeds, mirrored via GitHub Actions",
  "currencies": [
   "AUD",
@@ -16,30 +16,16 @@
   "thisweek"
  ],
  "feeds_failed": [],
- "count": 268,
+ "count": 267,
  "count_by_impact": {
-  "low": 195,
+  "low": 194,
   "medium": 23,
   "high": 49,
   "holiday": 1
  },
- "first_instant": "2026-12-02T13:15:00Z",
+ "first_instant": "2026-12-02T15:30:00Z",
  "last_instant": "2026-12-18T15:00:00Z",
  "events": [
-  {
-   "id": "8ebd318323d7",
-   "ccy": "USD",
-   "title": "ADP Non-Farm Employment Change",
-   "impact": "low",
-   "instant": "2026-12-02T13:15:00Z",
-   "local_date": "2026-12-02",
-   "all_day": false,
-   "forecast": "80K",
-   "previous": "86K",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
   {
    "id": "9952f9419fbe",
    "ccy": "USD",
