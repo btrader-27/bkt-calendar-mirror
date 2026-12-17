@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T13:47:24Z",
+ "generated_at": "2026-12-17T14:47:26Z",
  "source": "forexfactory weekly feeds, mirrored via GitHub Actions",
  "currencies": [
   "AUD",
@@ -16,30 +16,16 @@
   "thisweek"
  ],
  "feeds_failed": [],
- "count": 252,
+ "count": 251,
  "count_by_impact": {
-  "low": 180,
+  "low": 179,
   "medium": 22,
   "high": 49,
   "holiday": 1
  },
- "first_instant": "2026-12-03T14:45:00Z",
+ "first_instant": "2026-12-03T15:00:00Z",
  "last_instant": "2026-12-18T15:00:00Z",
  "events": [
-  {
-   "id": "1817ba5100e8",
-   "ccy": "USD",
-   "title": "Final Services PMI",
-   "impact": "low",
-   "instant": "2026-12-03T14:45:00Z",
-   "local_date": "2026-12-03",
-   "all_day": false,
-   "forecast": "54.7",
-   "previous": "54.7",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
   {
    "id": "c8713ce4fc41",
    "ccy": "USD",
