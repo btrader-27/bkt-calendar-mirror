@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T23:59:31Z",
+ "generated_at": "2026-12-17T00:47:25Z",
  "source": "forexfactory weekly feeds, mirrored via GitHub Actions",
  "currencies": [
   "AUD",
@@ -16,44 +16,16 @@
   "thisweek"
  ],
  "feeds_failed": [],
- "count": 266,
+ "count": 264,
  "count_by_impact": {
-  "low": 193,
+  "low": 191,
   "medium": 23,
   "high": 49,
   "holiday": 1
  },
- "first_instant": "2026-12-03T00:00:00Z",
+ "first_instant": "2026-12-03T03:35:00Z",
  "last_instant": "2026-12-18T15:00:00Z",
  "events": [
-  {
-   "id": "70f562f7f4a1",
-   "ccy": "NZD",
-   "title": "ANZ Commodity Prices m/m",
-   "impact": "low",
-   "instant": "2026-12-03T00:00:00Z",
-   "local_date": "2026-12-02",
-   "all_day": false,
-   "forecast": "",
-   "previous": "0.6%",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "ea4fa3437a6e",
-   "ccy": "AUD",
-   "title": "Goods Trade Balance",
-   "impact": "low",
-   "instant": "2026-12-03T00:30:00Z",
-   "local_date": "2026-12-02",
-   "all_day": false,
-   "forecast": "1.55B",
-   "previous": "2.83B",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
   {
    "id": "ea35f5f50f0d",
    "ccy": "JPY",
