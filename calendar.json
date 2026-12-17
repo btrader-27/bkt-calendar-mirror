@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T07:47:25Z",
+ "generated_at": "2026-12-17T08:47:30Z",
  "source": "forexfactory weekly feeds, mirrored via GitHub Actions",
  "currencies": [
   "AUD",
@@ -16,44 +16,16 @@
   "thisweek"
  ],
  "feeds_failed": [],
- "count": 263,
+ "count": 261,
  "count_by_impact": {
-  "low": 190,
+  "low": 188,
   "medium": 23,
   "high": 49,
   "holiday": 1
  },
- "first_instant": "2026-12-03T08:15:00Z",
+ "first_instant": "2026-12-03T08:50:00Z",
  "last_instant": "2026-12-18T15:00:00Z",
  "events": [
-  {
-   "id": "e07913abf14d",
-   "ccy": "EUR",
-   "title": "Spanish Services PMI",
-   "impact": "low",
-   "instant": "2026-12-03T08:15:00Z",
-   "local_date": "2026-12-03",
-   "all_day": false,
-   "forecast": "56.1",
-   "previous": "57.2",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "4ba05b2b9d5b",
-   "ccy": "EUR",
-   "title": "Italian Services PMI",
-   "impact": "low",
-   "instant": "2026-12-03T08:45:00Z",
-   "local_date": "2026-12-03",
-   "all_day": false,
-   "forecast": "51.8",
-   "previous": "52.0",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
   {
    "id": "e8ae3b578c14",
    "ccy": "EUR",
