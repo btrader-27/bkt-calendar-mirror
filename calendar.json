@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T14:47:28Z",
+ "generated_at": "2026-12-18T15:00:13Z",
  "source": "forexfactory weekly feeds, mirrored via GitHub Actions",
  "currencies": [
   "AUD",
@@ -16,58 +16,16 @@
   "thisweek"
  ],
  "feeds_failed": [],
- "count": 240,
+ "count": 237,
  "count_by_impact": {
-  "low": 172,
-  "medium": 21,
+  "low": 171,
+  "medium": 19,
   "high": 46,
   "holiday": 1
  },
- "first_instant": "2026-12-04T15:00:00Z",
+ "first_instant": "2026-12-04T15:30:00Z",
  "last_instant": "2026-12-18T15:00:00Z",
  "events": [
-  {
-   "id": "d0b114b91235",
-   "ccy": "CAD",
-   "title": "Ivey PMI",
-   "impact": "low",
-   "instant": "2026-12-04T15:00:00Z",
-   "local_date": "2026-12-04",
-   "all_day": false,
-   "forecast": "57.5",
-   "previous": "58.3",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "476415275754",
-   "ccy": "USD",
-   "title": "Prelim UoM Consumer Sentiment",
-   "impact": "medium",
-   "instant": "2026-12-04T15:00:00Z",
-   "local_date": "2026-12-04",
-   "all_day": false,
-   "forecast": "53.4",
-   "previous": "51.0",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "60750951b61b",
-   "ccy": "USD",
-   "title": "Prelim UoM Inflation Expectations",
-   "impact": "medium",
-   "instant": "2026-12-04T15:00:00Z",
-   "local_date": "2026-12-04",
-   "all_day": false,
-   "forecast": "",
-   "previous": "4.3%",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
   {
    "id": "3cf973dbf1e5",
    "ccy": "EUR",
