@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T02:47:25Z",
+ "generated_at": "2026-12-18T03:47:33Z",
  "source": "forexfactory weekly feeds, mirrored via GitHub Actions",
  "currencies": [
   "AUD",
@@ -16,10 +16,10 @@
   "thisweek"
  ],
  "feeds_failed": [],
- "count": 248,
+ "count": 250,
  "count_by_impact": {
   "low": 177,
-  "high": 49,
+  "high": 51,
   "medium": 21,
   "holiday": 1
  },
@@ -3270,6 +3270,34 @@
    "all_day": false,
    "forecast": "-21",
    "previous": "-22",
+   "actual": "",
+   "source": "forexfactory",
+   "feed": "thisweek"
+  },
+  {
+   "id": "ac36301fcab7",
+   "ccy": "JPY",
+   "title": "BOJ Policy Rate",
+   "impact": "high",
+   "instant": "2026-12-18T02:53:00Z",
+   "local_date": "2026-12-17",
+   "all_day": false,
+   "forecast": "<1.50%",
+   "previous": "<1.25%",
+   "actual": "",
+   "source": "forexfactory",
+   "feed": "thisweek"
+  },
+  {
+   "id": "7b0208ce3d09",
+   "ccy": "JPY",
+   "title": "Monetary Policy Statement",
+   "impact": "high",
+   "instant": "2026-12-18T02:53:00Z",
+   "local_date": "2026-12-17",
+   "all_day": false,
+   "forecast": "",
+   "previous": "",
    "actual": "",
    "source": "forexfactory",
    "feed": "thisweek"
