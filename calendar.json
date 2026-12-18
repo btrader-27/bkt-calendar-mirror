@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T06:47:30Z",
+ "generated_at": "2026-12-18T07:47:29Z",
  "source": "forexfactory weekly feeds, mirrored via GitHub Actions",
  "currencies": [
   "AUD",
@@ -16,30 +16,16 @@
   "thisweek"
  ],
  "feeds_failed": [],
- "count": 250,
+ "count": 249,
  "count_by_impact": {
-  "low": 177,
+  "low": 176,
   "high": 51,
   "medium": 21,
   "holiday": 1
  },
- "first_instant": "2026-12-04T07:45:00Z",
+ "first_instant": "2026-12-04T09:30:00Z",
  "last_instant": "2026-12-18T15:00:00Z",
  "events": [
-  {
-   "id": "93ae4db7794f",
-   "ccy": "EUR",
-   "title": "French Industrial Production m/m",
-   "impact": "low",
-   "instant": "2026-12-04T07:45:00Z",
-   "local_date": "2026-12-04",
-   "all_day": false,
-   "forecast": "0.2%",
-   "previous": "-0.5%",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
   {
    "id": "71aebea591a9",
    "ccy": "GBP",
