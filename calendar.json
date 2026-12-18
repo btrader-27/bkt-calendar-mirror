@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T12:47:37Z",
+ "generated_at": "2026-12-18T13:47:29Z",
  "source": "forexfactory weekly feeds, mirrored via GitHub Actions",
  "currencies": [
   "AUD",
@@ -16,86 +16,16 @@
   "thisweek"
  ],
  "feeds_failed": [],
- "count": 246,
+ "count": 241,
  "count_by_impact": {
-  "high": 51,
   "low": 173,
   "medium": 21,
+  "high": 46,
   "holiday": 1
  },
- "first_instant": "2026-12-04T13:30:00Z",
+ "first_instant": "2026-12-04T14:30:00Z",
  "last_instant": "2026-12-18T15:00:00Z",
  "events": [
-  {
-   "id": "edfd5bf05339",
-   "ccy": "CAD",
-   "title": "Employment Change",
-   "impact": "high",
-   "instant": "2026-12-04T13:30:00Z",
-   "local_date": "2026-12-04",
-   "all_day": false,
-   "forecast": "19.2K",
-   "previous": "-4.7K",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "be9e768896d4",
-   "ccy": "CAD",
-   "title": "Unemployment Rate",
-   "impact": "high",
-   "instant": "2026-12-04T13:30:00Z",
-   "local_date": "2026-12-04",
-   "all_day": false,
-   "forecast": "6.7%",
-   "previous": "6.7%",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "1b891c111a84",
-   "ccy": "USD",
-   "title": "Average Hourly Earnings m/m",
-   "impact": "high",
-   "instant": "2026-12-04T13:30:00Z",
-   "local_date": "2026-12-04",
-   "all_day": false,
-   "forecast": "0.3%",
-   "previous": "0.4%",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "6abeb295b156",
-   "ccy": "USD",
-   "title": "Non-Farm Employment Change",
-   "impact": "high",
-   "instant": "2026-12-04T13:30:00Z",
-   "local_date": "2026-12-04",
-   "all_day": false,
-   "forecast": "92K",
-   "previous": "165K",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "69d782aaf164",
-   "ccy": "USD",
-   "title": "Unemployment Rate",
-   "impact": "high",
-   "instant": "2026-12-04T13:30:00Z",
-   "local_date": "2026-12-04",
-   "all_day": false,
-   "forecast": "4.1%",
-   "previous": "4.1%",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
   {
    "id": "2433b610dda6",
    "ccy": "EUR",
