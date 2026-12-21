@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T09:47:51Z",
+ "generated_at": "2026-12-21T10:47:29Z",
  "source": "forexfactory weekly feeds, mirrored via GitHub Actions",
  "currencies": [
   "AUD",
@@ -16,58 +16,16 @@
   "thisweek"
  ],
  "feeds_failed": [],
- "count": 269,
+ "count": 267,
  "count_by_impact": {
-  "low": 187,
+  "low": 185,
   "high": 50,
   "holiday": 11,
   "medium": 21
  },
- "first_instant": "2026-12-07T10:00:00Z",
+ "first_instant": "2026-12-07T11:30:00Z",
  "last_instant": "2026-12-25T13:00:00Z",
  "events": [
-  {
-   "id": "f46798279a72",
-   "ccy": "EUR",
-   "title": "Final Employment Change q/q",
-   "impact": "low",
-   "instant": "2026-12-07T10:00:00Z",
-   "local_date": "2026-12-07",
-   "all_day": false,
-   "forecast": "0.0%",
-   "previous": "0.0%",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "df95bc4b7504",
-   "ccy": "EUR",
-   "title": "Revised GDP q/q",
-   "impact": "low",
-   "instant": "2026-12-07T10:00:00Z",
-   "local_date": "2026-12-07",
-   "all_day": false,
-   "forecast": "0.4%",
-   "previous": "0.4%",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "4259b1bd51fd",
-   "ccy": "GBP",
-   "title": "MPC Member Breeden Speaks",
-   "impact": "low",
-   "instant": "2026-12-07T10:30:00Z",
-   "local_date": "2026-12-07",
-   "all_day": false,
-   "forecast": "",
-   "previous": "",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
   {
    "id": "fd83d8348e6d",
    "ccy": "GBP",
@@ -3242,6 +3200,20 @@
    "all_day": false,
    "forecast": "",
    "previous": "",
+   "actual": "",
+   "source": "forexfactory",
+   "feed": "thisweek"
+  },
+  {
+   "id": "4572d0fb232a",
+   "ccy": "JPY",
+   "title": "BOJ Core CPI y/y",
+   "impact": "low",
+   "instant": "2026-12-22T05:00:00Z",
+   "local_date": "2026-12-22",
+   "all_day": false,
+   "forecast": "",
+   "previous": "2.3%",
    "actual": "",
    "source": "forexfactory",
    "feed": "thisweek"
