@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T22:47:31Z",
+ "generated_at": "2026-12-21T23:47:30Z",
  "source": "forexfactory weekly feeds, mirrored via GitHub Actions",
  "currencies": [
   "AUD",
@@ -16,44 +16,16 @@
   "thisweek"
  ],
  "feeds_failed": [],
- "count": 263,
+ "count": 261,
  "count_by_impact": {
-  "low": 182,
+  "low": 180,
   "high": 49,
   "holiday": 11,
   "medium": 21
  },
- "first_instant": "2026-12-07T23:30:00Z",
+ "first_instant": "2026-12-07T23:50:00Z",
  "last_instant": "2026-12-25T13:00:00Z",
  "events": [
-  {
-   "id": "d7021f37244e",
-   "ccy": "JPY",
-   "title": "Average Cash Earnings y/y",
-   "impact": "low",
-   "instant": "2026-12-07T23:30:00Z",
-   "local_date": "2026-12-07",
-   "all_day": false,
-   "forecast": "3.8%",
-   "previous": "4.6%",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "d696b0813562",
-   "ccy": "JPY",
-   "title": "Household Spending y/y",
-   "impact": "low",
-   "instant": "2026-12-07T23:30:00Z",
-   "local_date": "2026-12-07",
-   "all_day": false,
-   "forecast": "-2.1%",
-   "previous": "-6.8%",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
   {
    "id": "85c0ed9f9fed",
    "ccy": "JPY",
