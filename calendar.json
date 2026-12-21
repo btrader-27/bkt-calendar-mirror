@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T19:47:50Z",
+ "generated_at": "2026-12-21T20:47:29Z",
  "source": "forexfactory weekly feeds, mirrored via GitHub Actions",
  "currencies": [
   "AUD",
@@ -16,30 +16,16 @@
   "thisweek"
  ],
  "feeds_failed": [],
- "count": 265,
+ "count": 264,
  "count_by_impact": {
-  "low": 184,
+  "low": 183,
   "high": 49,
   "holiday": 11,
   "medium": 21
  },
- "first_instant": "2026-12-07T20:00:00Z",
+ "first_instant": "2026-12-07T21:45:00Z",
  "last_instant": "2026-12-25T13:00:00Z",
  "events": [
-  {
-   "id": "8bc1621fe40e",
-   "ccy": "USD",
-   "title": "Consumer Credit m/m",
-   "impact": "low",
-   "instant": "2026-12-07T20:00:00Z",
-   "local_date": "2026-12-07",
-   "all_day": false,
-   "forecast": "12.6B",
-   "previous": "27.8B",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
   {
    "id": "c990bb0b47a2",
    "ccy": "NZD",
