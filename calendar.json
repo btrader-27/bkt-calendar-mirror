@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T04:47:37Z",
+ "generated_at": "2026-12-21T05:47:29Z",
  "source": "forexfactory weekly feeds, mirrored via GitHub Actions",
  "currencies": [
   "AUD",
@@ -16,30 +16,16 @@
   "thisweek"
  ],
  "feeds_failed": [],
- "count": 277,
+ "count": 276,
  "count_by_impact": {
-  "low": 194,
+  "low": 193,
   "medium": 22,
   "high": 50,
   "holiday": 11
  },
- "first_instant": "2026-12-07T05:00:00Z",
+ "first_instant": "2026-12-07T07:00:00Z",
  "last_instant": "2026-12-25T13:00:00Z",
  "events": [
-  {
-   "id": "c25102c1257e",
-   "ccy": "JPY",
-   "title": "Leading Indicators",
-   "impact": "low",
-   "instant": "2026-12-07T05:00:00Z",
-   "local_date": "2026-12-07",
-   "all_day": false,
-   "forecast": "117.0%",
-   "previous": "116.4%",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
   {
    "id": "4717049b18bd",
    "ccy": "EUR",
