@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T07:47:27Z",
+ "generated_at": "2026-12-21T08:47:32Z",
  "source": "forexfactory weekly feeds, mirrored via GitHub Actions",
  "currencies": [
   "AUD",
@@ -16,44 +16,16 @@
   "thisweek"
  ],
  "feeds_failed": [],
- "count": 273,
+ "count": 271,
  "count_by_impact": {
-  "low": 190,
   "medium": 22,
+  "low": 188,
   "high": 50,
   "holiday": 11
  },
- "first_instant": "2026-12-07T08:00:00Z",
+ "first_instant": "2026-12-07T09:15:00Z",
  "last_instant": "2026-12-25T13:00:00Z",
  "events": [
-  {
-   "id": "44d5f2c4de57",
-   "ccy": "CHF",
-   "title": "Foreign Currency Reserves",
-   "impact": "low",
-   "instant": "2026-12-07T08:00:00Z",
-   "local_date": "2026-12-07",
-   "all_day": false,
-   "forecast": "",
-   "previous": "759B",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "9188bfd634cc",
-   "ccy": "CHF",
-   "title": "Unemployment Rate",
-   "impact": "low",
-   "instant": "2026-12-07T08:00:00Z",
-   "local_date": "2026-12-07",
-   "all_day": false,
-   "forecast": "3.1%",
-   "previous": "3.1%",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
   {
    "id": "dd0bb6c7b76e",
    "ccy": "GBP",
