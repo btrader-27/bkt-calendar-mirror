@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T10:47:29Z",
+ "generated_at": "2026-12-21T11:47:29Z",
  "source": "forexfactory weekly feeds, mirrored via GitHub Actions",
  "currencies": [
   "AUD",
@@ -16,30 +16,16 @@
   "thisweek"
  ],
  "feeds_failed": [],
- "count": 267,
+ "count": 266,
  "count_by_impact": {
-  "low": 185,
   "high": 50,
+  "low": 184,
   "holiday": 11,
   "medium": 21
  },
- "first_instant": "2026-12-07T11:30:00Z",
+ "first_instant": "2026-12-07T13:30:00Z",
  "last_instant": "2026-12-25T13:00:00Z",
  "events": [
-  {
-   "id": "fd83d8348e6d",
-   "ccy": "GBP",
-   "title": "MPC Member Ramsden Speaks",
-   "impact": "low",
-   "instant": "2026-12-07T11:30:00Z",
-   "local_date": "2026-12-07",
-   "all_day": false,
-   "forecast": "",
-   "previous": "",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
   {
    "id": "be21778564c3",
    "ccy": "EUR",
