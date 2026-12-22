@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T10:47:46Z",
+ "generated_at": "2026-12-22T11:47:30Z",
  "source": "forexfactory weekly feeds, mirrored via GitHub Actions",
  "currencies": [
   "AUD",
@@ -16,30 +16,16 @@
   "thisweek"
  ],
  "feeds_failed": [],
- "count": 245,
+ "count": 244,
  "count_by_impact": {
-  "low": 168,
+  "low": 167,
   "medium": 21,
   "high": 46,
   "holiday": 10
  },
- "first_instant": "2026-12-08T11:00:00Z",
+ "first_instant": "2026-12-08T13:14:00Z",
  "last_instant": "2026-12-25T13:00:00Z",
  "events": [
-  {
-   "id": "9287e468f4dc",
-   "ccy": "USD",
-   "title": "NFIB Small Business Index",
-   "impact": "low",
-   "instant": "2026-12-08T11:00:00Z",
-   "local_date": "2026-12-08",
-   "all_day": false,
-   "forecast": "98.0",
-   "previous": "97.8",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
   {
    "id": "bcf9007965a7",
    "ccy": "USD",
