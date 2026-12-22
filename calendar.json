@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T04:47:27Z",
+ "generated_at": "2026-12-22T05:47:33Z",
  "source": "forexfactory weekly feeds, mirrored via GitHub Actions",
  "currencies": [
   "AUD",
@@ -16,30 +16,16 @@
   "thisweek"
  ],
  "feeds_failed": [],
- "count": 251,
+ "count": 250,
  "count_by_impact": {
-  "low": 173,
+  "low": 172,
   "holiday": 11,
   "medium": 21,
   "high": 46
  },
- "first_instant": "2026-12-08T05:00:00Z",
+ "first_instant": "2026-12-08T07:00:00Z",
  "last_instant": "2026-12-25T13:00:00Z",
  "events": [
-  {
-   "id": "02a3fb9ff61d",
-   "ccy": "JPY",
-   "title": "Economy Watchers Sentiment",
-   "impact": "low",
-   "instant": "2026-12-08T05:00:00Z",
-   "local_date": "2026-12-08",
-   "all_day": false,
-   "forecast": "45.7",
-   "previous": "46.1",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
   {
    "id": "dd9f304af29a",
    "ccy": "EUR",
