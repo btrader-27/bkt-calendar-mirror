@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T06:47:28Z",
+ "generated_at": "2026-12-22T07:47:29Z",
  "source": "forexfactory weekly feeds, mirrored via GitHub Actions",
  "currencies": [
   "AUD",
@@ -16,58 +16,16 @@
   "thisweek"
  ],
  "feeds_failed": [],
- "count": 250,
+ "count": 247,
  "count_by_impact": {
-  "low": 172,
-  "holiday": 11,
+  "low": 170,
   "medium": 21,
-  "high": 46
+  "high": 46,
+  "holiday": 10
  },
- "first_instant": "2026-12-08T07:00:00Z",
+ "first_instant": "2026-12-08T10:02:00Z",
  "last_instant": "2026-12-25T13:00:00Z",
  "events": [
-  {
-   "id": "dd9f304af29a",
-   "ccy": "EUR",
-   "title": "German Industrial Production m/m",
-   "impact": "low",
-   "instant": "2026-12-08T07:00:00Z",
-   "local_date": "2026-12-08",
-   "all_day": false,
-   "forecast": "-0.1%",
-   "previous": "0.7%",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "c1986c1494d4",
-   "ccy": "EUR",
-   "title": "Italian Bank Holiday",
-   "impact": "holiday",
-   "instant": "2026-12-08T07:03:00Z",
-   "local_date": "2026-12-08",
-   "all_day": true,
-   "forecast": "",
-   "previous": "",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "0a8eaff0be78",
-   "ccy": "EUR",
-   "title": "French Trade Balance",
-   "impact": "low",
-   "instant": "2026-12-08T07:45:00Z",
-   "local_date": "2026-12-08",
-   "all_day": false,
-   "forecast": "-6.4B",
-   "previous": "-7.3B",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
   {
    "id": "30c6e923cb38",
    "ccy": "GBP",
