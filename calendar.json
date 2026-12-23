@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T14:47:47Z",
+ "generated_at": "2026-12-23T15:47:31Z",
  "source": "forexfactory weekly feeds, mirrored via GitHub Actions",
  "currencies": [
   "AUD",
@@ -16,72 +16,16 @@
   "thisweek"
  ],
  "feeds_failed": [],
- "count": 225,
+ "count": 221,
  "count_by_impact": {
-  "low": 156,
-  "high": 40,
+  "low": 153,
+  "high": 39,
   "medium": 19,
   "holiday": 10
  },
- "first_instant": "2026-12-09T15:00:00Z",
+ "first_instant": "2026-12-09T18:00:00Z",
  "last_instant": "2026-12-25T13:00:00Z",
  "events": [
-  {
-   "id": "0a48e6dd22e7",
-   "ccy": "USD",
-   "title": "Existing Home Sales",
-   "impact": "low",
-   "instant": "2026-12-09T15:00:00Z",
-   "local_date": "2026-12-09",
-   "all_day": false,
-   "forecast": "3.65M",
-   "previous": "3.75M",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "7ec553d29650",
-   "ccy": "USD",
-   "title": "Final Wholesale Inventories m/m",
-   "impact": "low",
-   "instant": "2026-12-09T15:00:00Z",
-   "local_date": "2026-12-09",
-   "all_day": false,
-   "forecast": "0.8%",
-   "previous": "0.9%",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "b9065968716f",
-   "ccy": "CAD",
-   "title": "BOC Press Conference",
-   "impact": "high",
-   "instant": "2026-12-09T15:30:00Z",
-   "local_date": "2026-12-09",
-   "all_day": false,
-   "forecast": "",
-   "previous": "",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "4cc1ebe2c457",
-   "ccy": "USD",
-   "title": "Crude Oil Inventories",
-   "impact": "low",
-   "instant": "2026-12-09T15:30:00Z",
-   "local_date": "2026-12-09",
-   "all_day": false,
-   "forecast": "1.5M",
-   "previous": "3.3M",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
   {
    "id": "062e5fa3656b",
    "ccy": "EUR",
