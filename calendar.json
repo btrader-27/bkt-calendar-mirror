@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T12:47:31Z",
+ "generated_at": "2026-12-23T13:47:29Z",
  "source": "forexfactory weekly feeds, mirrored via GitHub Actions",
  "currencies": [
   "AUD",
@@ -16,10 +16,10 @@
   "thisweek"
  ],
  "feeds_failed": [],
- "count": 226,
+ "count": 227,
  "count_by_impact": {
   "high": 42,
-  "low": 155,
+  "low": 156,
   "medium": 19,
   "holiday": 10
  },
@@ -2906,6 +2906,20 @@
    "all_day": false,
    "forecast": "0.3%",
    "previous": "0.3%",
+   "actual": "",
+   "source": "forexfactory",
+   "feed": "thisweek"
+  },
+  {
+   "id": "ad79dde31f52",
+   "ccy": "USD",
+   "title": "Unemployment Claims",
+   "impact": "low",
+   "instant": "2026-12-23T13:30:00Z",
+   "local_date": "2026-12-23",
+   "all_day": false,
+   "forecast": "190K",
+   "previous": "181K",
    "actual": "",
    "source": "forexfactory",
    "feed": "thisweek"
