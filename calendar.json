@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T06:47:28Z",
+ "generated_at": "2026-12-23T07:47:38Z",
  "source": "forexfactory weekly feeds, mirrored via GitHub Actions",
  "currencies": [
   "AUD",
@@ -16,30 +16,16 @@
   "thisweek"
  ],
  "feeds_failed": [],
- "count": 229,
+ "count": 228,
  "count_by_impact": {
-  "low": 157,
   "medium": 20,
+  "low": 156,
   "high": 42,
   "holiday": 10
  },
- "first_instant": "2026-12-09T07:00:00Z",
+ "first_instant": "2026-12-09T09:10:00Z",
  "last_instant": "2026-12-25T13:00:00Z",
  "events": [
-  {
-   "id": "ea3a735bd70e",
-   "ccy": "EUR",
-   "title": "German Trade Balance",
-   "impact": "low",
-   "instant": "2026-12-09T07:00:00Z",
-   "local_date": "2026-12-09",
-   "all_day": false,
-   "forecast": "16.7B",
-   "previous": "15.6B",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
   {
    "id": "a051ca2b418c",
    "ccy": "EUR",
