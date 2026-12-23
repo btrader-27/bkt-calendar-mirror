@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T18:47:28Z",
+ "generated_at": "2026-12-23T19:47:37Z",
  "source": "forexfactory weekly feeds, mirrored via GitHub Actions",
  "currencies": [
   "AUD",
@@ -16,72 +16,16 @@
   "thisweek"
  ],
  "feeds_failed": [],
- "count": 220,
+ "count": 216,
  "count_by_impact": {
-  "high": 39,
   "low": 152,
+  "high": 35,
   "medium": 19,
   "holiday": 10
  },
- "first_instant": "2026-12-09T19:00:00Z",
+ "first_instant": "2026-12-09T21:45:00Z",
  "last_instant": "2026-12-25T13:00:00Z",
  "events": [
-  {
-   "id": "d49cc63ed398",
-   "ccy": "USD",
-   "title": "FOMC Economic Projections",
-   "impact": "high",
-   "instant": "2026-12-09T19:00:00Z",
-   "local_date": "2026-12-09",
-   "all_day": false,
-   "forecast": "",
-   "previous": "",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "88d36bb4a809",
-   "ccy": "USD",
-   "title": "FOMC Statement",
-   "impact": "high",
-   "instant": "2026-12-09T19:00:00Z",
-   "local_date": "2026-12-09",
-   "all_day": false,
-   "forecast": "",
-   "previous": "",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "9bf3b21cfbd9",
-   "ccy": "USD",
-   "title": "Federal Funds Rate",
-   "impact": "high",
-   "instant": "2026-12-09T19:00:00Z",
-   "local_date": "2026-12-09",
-   "all_day": false,
-   "forecast": "4.25%",
-   "previous": "4.00%",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "17654e798013",
-   "ccy": "USD",
-   "title": "FOMC Press Conference",
-   "impact": "high",
-   "instant": "2026-12-09T19:30:00Z",
-   "local_date": "2026-12-09",
-   "all_day": false,
-   "forecast": "",
-   "previous": "",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
   {
    "id": "ca9b3348ce96",
    "ccy": "NZD",
