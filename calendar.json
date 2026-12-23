@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T00:47:28Z",
+ "generated_at": "2026-12-23T01:47:27Z",
  "source": "forexfactory weekly feeds, mirrored via GitHub Actions",
  "currencies": [
   "AUD",
@@ -16,58 +16,16 @@
   "thisweek"
  ],
  "feeds_failed": [],
- "count": 234,
+ "count": 231,
  "count_by_impact": {
-  "high": 46,
+  "high": 43,
   "low": 158,
   "medium": 20,
   "holiday": 10
  },
- "first_instant": "2026-12-09T01:00:00Z",
+ "first_instant": "2026-12-09T02:00:00Z",
  "last_instant": "2026-12-25T13:00:00Z",
  "events": [
-  {
-   "id": "e5fc4374987f",
-   "ccy": "NZD",
-   "title": "Official Cash Rate",
-   "impact": "high",
-   "instant": "2026-12-09T01:00:00Z",
-   "local_date": "2026-12-08",
-   "all_day": false,
-   "forecast": "3.00%",
-   "previous": "2.75%",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "936c9700ae15",
-   "ccy": "NZD",
-   "title": "RBNZ Monetary Policy Statement",
-   "impact": "high",
-   "instant": "2026-12-09T01:00:00Z",
-   "local_date": "2026-12-08",
-   "all_day": false,
-   "forecast": "",
-   "previous": "",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "ff9083096867",
-   "ccy": "NZD",
-   "title": "RBNZ Rate Statement",
-   "impact": "high",
-   "instant": "2026-12-09T01:00:00Z",
-   "local_date": "2026-12-08",
-   "all_day": false,
-   "forecast": "",
-   "previous": "",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
   {
    "id": "7a0ca8f7ac53",
    "ccy": "NZD",
