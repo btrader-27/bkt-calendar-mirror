@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T01:47:27Z",
+ "generated_at": "2026-12-23T02:15:26Z",
  "source": "forexfactory weekly feeds, mirrored via GitHub Actions",
  "currencies": [
   "AUD",
@@ -16,30 +16,16 @@
   "thisweek"
  ],
  "feeds_failed": [],
- "count": 231,
+ "count": 230,
  "count_by_impact": {
-  "high": 43,
   "low": 158,
   "medium": 20,
+  "high": 42,
   "holiday": 10
  },
- "first_instant": "2026-12-09T02:00:00Z",
+ "first_instant": "2026-12-09T06:00:00Z",
  "last_instant": "2026-12-25T13:00:00Z",
  "events": [
-  {
-   "id": "7a0ca8f7ac53",
-   "ccy": "NZD",
-   "title": "RBNZ Press Conference",
-   "impact": "high",
-   "instant": "2026-12-09T02:00:00Z",
-   "local_date": "2026-12-08",
-   "all_day": false,
-   "forecast": "",
-   "previous": "",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
   {
    "id": "164b5bfe8a3d",
    "ccy": "JPY",
