@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T23:47:29Z",
+ "generated_at": "2026-12-23T00:47:28Z",
  "source": "forexfactory weekly feeds, mirrored via GitHub Actions",
  "currencies": [
   "AUD",
@@ -16,30 +16,16 @@
   "thisweek"
  ],
  "feeds_failed": [],
- "count": 235,
+ "count": 234,
  "count_by_impact": {
-  "low": 159,
   "high": 46,
+  "low": 158,
   "medium": 20,
   "holiday": 10
  },
- "first_instant": "2026-12-08T23:50:00Z",
+ "first_instant": "2026-12-09T01:00:00Z",
  "last_instant": "2026-12-25T13:00:00Z",
  "events": [
-  {
-   "id": "326bf894c91b",
-   "ccy": "JPY",
-   "title": "M2 Money Stock y/y",
-   "impact": "low",
-   "instant": "2026-12-08T23:50:00Z",
-   "local_date": "2026-12-08",
-   "all_day": false,
-   "forecast": "1.7%",
-   "previous": "1.7%",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
   {
    "id": "e5fc4374987f",
    "ccy": "NZD",
