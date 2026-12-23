@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T09:47:30Z",
+ "generated_at": "2026-12-23T10:47:29Z",
  "source": "forexfactory weekly feeds, mirrored via GitHub Actions",
  "currencies": [
   "AUD",
@@ -16,30 +16,16 @@
   "thisweek"
  ],
  "feeds_failed": [],
- "count": 227,
+ "count": 226,
  "count_by_impact": {
-  "low": 156,
   "high": 42,
+  "low": 155,
   "medium": 19,
   "holiday": 10
  },
- "first_instant": "2026-12-09T10:00:00Z",
+ "first_instant": "2026-12-09T14:45:00Z",
  "last_instant": "2026-12-25T13:00:00Z",
  "events": [
-  {
-   "id": "449739d6b1ac",
-   "ccy": "GBP",
-   "title": "MPC Member Breeden Speaks",
-   "impact": "low",
-   "instant": "2026-12-09T10:00:00Z",
-   "local_date": "2026-12-09",
-   "all_day": false,
-   "forecast": "",
-   "previous": "",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
   {
    "id": "0afd3a3cbb1f",
    "ccy": "CAD",
