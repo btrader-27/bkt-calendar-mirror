@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T06:47:40Z",
+ "generated_at": "2026-12-24T07:47:29Z",
  "source": "forexfactory weekly feeds, mirrored via GitHub Actions",
  "currencies": [
   "AUD",
@@ -16,30 +16,16 @@
   "thisweek"
  ],
  "feeds_failed": [],
- "count": 214,
+ "count": 213,
  "count_by_impact": {
-  "low": 148,
   "high": 37,
+  "low": 147,
   "medium": 19,
   "holiday": 10
  },
- "first_instant": "2026-12-10T07:00:00Z",
+ "first_instant": "2026-12-10T08:30:00Z",
  "last_instant": "2026-12-25T13:00:00Z",
  "events": [
-  {
-   "id": "07f25222221e",
-   "ccy": "EUR",
-   "title": "German Final CPI m/m",
-   "impact": "low",
-   "instant": "2026-12-10T07:00:00Z",
-   "local_date": "2026-12-10",
-   "all_day": false,
-   "forecast": "-0.5%",
-   "previous": "-0.5%",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
   {
    "id": "0928c7218ef9",
    "ccy": "CHF",
