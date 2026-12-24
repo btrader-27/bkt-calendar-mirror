@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T18:47:29Z",
+ "generated_at": "2026-12-24T19:47:30Z",
  "source": "forexfactory weekly feeds, mirrored via GitHub Actions",
  "currencies": [
   "AUD",
@@ -16,44 +16,16 @@
   "thisweek"
  ],
  "feeds_failed": [],
- "count": 202,
+ "count": 200,
  "count_by_impact": {
-  "low": 143,
+  "low": 141,
   "high": 30,
   "medium": 19,
   "holiday": 10
  },
- "first_instant": "2026-12-10T18:58:00Z",
+ "first_instant": "2026-12-10T21:30:00Z",
  "last_instant": "2026-12-25T13:00:00Z",
  "events": [
-  {
-   "id": "b2705ef2e92b",
-   "ccy": "USD",
-   "title": "Federal Budget Balance",
-   "impact": "low",
-   "instant": "2026-12-10T18:58:00Z",
-   "local_date": "2026-12-10",
-   "all_day": false,
-   "forecast": "-264.7B",
-   "previous": "-404.1B",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "59b42afc8225",
-   "ccy": "USD",
-   "title": "Federal Budget Balance",
-   "impact": "low",
-   "instant": "2026-12-10T19:00:00Z",
-   "local_date": "2026-12-10",
-   "all_day": false,
-   "forecast": "-264.7B",
-   "previous": "-404.1B",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
   {
    "id": "3e7eab88e3f4",
    "ccy": "AUD",
