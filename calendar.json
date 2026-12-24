@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T03:47:29Z",
+ "generated_at": "2026-12-24T04:47:28Z",
  "source": "forexfactory weekly feeds, mirrored via GitHub Actions",
  "currencies": [
   "AUD",
@@ -16,10 +16,10 @@
   "thisweek"
  ],
  "feeds_failed": [],
- "count": 213,
+ "count": 214,
  "count_by_impact": {
   "low": 148,
-  "high": 36,
+  "high": 37,
   "medium": 19,
   "holiday": 10
  },
@@ -2790,6 +2790,20 @@
    "title": "BOJ Gov Ueda Speaks",
    "impact": "high",
    "instant": "2026-12-24T01:05:00Z",
+   "local_date": "2026-12-23",
+   "all_day": false,
+   "forecast": "",
+   "previous": "",
+   "actual": "",
+   "source": "forexfactory",
+   "feed": "thisweek"
+  },
+  {
+   "id": "45199a94fd04",
+   "ccy": "JPY",
+   "title": "BOJ Gov Ueda Speaks",
+   "impact": "high",
+   "instant": "2026-12-24T03:44:00Z",
    "local_date": "2026-12-23",
    "all_day": false,
    "forecast": "",
