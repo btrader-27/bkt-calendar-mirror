@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T14:47:28Z",
+ "generated_at": "2026-12-24T15:47:28Z",
  "source": "forexfactory weekly feeds, mirrored via GitHub Actions",
  "currencies": [
   "AUD",
@@ -16,30 +16,16 @@
   "thisweek"
  ],
  "feeds_failed": [],
- "count": 204,
+ "count": 203,
  "count_by_impact": {
-  "low": 145,
+  "low": 144,
   "high": 30,
   "medium": 19,
   "holiday": 10
  },
- "first_instant": "2026-12-10T15:30:00Z",
+ "first_instant": "2026-12-10T18:01:00Z",
  "last_instant": "2026-12-25T13:00:00Z",
  "events": [
-  {
-   "id": "553e8019d6f8",
-   "ccy": "USD",
-   "title": "Natural Gas Storage",
-   "impact": "low",
-   "instant": "2026-12-10T15:30:00Z",
-   "local_date": "2026-12-10",
-   "all_day": false,
-   "forecast": "-27B",
-   "previous": "-24B",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
   {
    "id": "60a111de36c4",
    "ccy": "USD",
