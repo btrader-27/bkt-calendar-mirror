@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T12:47:31Z",
+ "generated_at": "2026-12-24T13:47:34Z",
  "source": "forexfactory weekly feeds, mirrored via GitHub Actions",
  "currencies": [
   "AUD",
@@ -16,86 +16,16 @@
   "thisweek"
  ],
  "feeds_failed": [],
- "count": 209,
+ "count": 204,
  "count_by_impact": {
-  "high": 34,
-  "low": 146,
+  "low": 145,
+  "high": 30,
   "medium": 19,
   "holiday": 10
  },
- "first_instant": "2026-12-10T13:30:00Z",
+ "first_instant": "2026-12-10T15:30:00Z",
  "last_instant": "2026-12-25T13:00:00Z",
  "events": [
-  {
-   "id": "1f7a0791a752",
-   "ccy": "USD",
-   "title": "CPI m/m",
-   "impact": "high",
-   "instant": "2026-12-10T13:30:00Z",
-   "local_date": "2026-12-10",
-   "all_day": false,
-   "forecast": "-0.1%",
-   "previous": "0.4%",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "ba6a7466be4a",
-   "ccy": "USD",
-   "title": "CPI y/y",
-   "impact": "high",
-   "instant": "2026-12-10T13:30:00Z",
-   "local_date": "2026-12-10",
-   "all_day": false,
-   "forecast": "3.7%",
-   "previous": "3.7%",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "5244674c2054",
-   "ccy": "USD",
-   "title": "Core CPI m/m",
-   "impact": "high",
-   "instant": "2026-12-10T13:30:00Z",
-   "local_date": "2026-12-10",
-   "all_day": false,
-   "forecast": "0.2%",
-   "previous": "0.3%",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "c813dc3a3d39",
-   "ccy": "USD",
-   "title": "Core CPI y/y",
-   "impact": "high",
-   "instant": "2026-12-10T13:30:00Z",
-   "local_date": "2026-12-10",
-   "all_day": false,
-   "forecast": "2.9%",
-   "previous": "2.6%",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "d654c7570c9e",
-   "ccy": "USD",
-   "title": "Unemployment Claims",
-   "impact": "low",
-   "instant": "2026-12-10T13:30:00Z",
-   "local_date": "2026-12-10",
-   "all_day": false,
-   "forecast": "192K",
-   "previous": "181K",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
   {
    "id": "553e8019d6f8",
    "ccy": "USD",
