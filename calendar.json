@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T08:47:30Z",
+ "generated_at": "2026-12-24T09:47:50Z",
  "source": "forexfactory weekly feeds, mirrored via GitHub Actions",
  "currencies": [
   "AUD",
@@ -16,30 +16,16 @@
   "thisweek"
  ],
  "feeds_failed": [],
- "count": 211,
+ "count": 210,
  "count_by_impact": {
-  "high": 35,
   "low": 147,
+  "high": 34,
   "medium": 19,
   "holiday": 10
  },
- "first_instant": "2026-12-10T09:00:00Z",
+ "first_instant": "2026-12-10T10:15:00Z",
  "last_instant": "2026-12-25T13:00:00Z",
  "events": [
-  {
-   "id": "da22eb93c14f",
-   "ccy": "CHF",
-   "title": "SNB Press Conference",
-   "impact": "high",
-   "instant": "2026-12-10T09:00:00Z",
-   "local_date": "2026-12-10",
-   "all_day": false,
-   "forecast": "",
-   "previous": "",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
   {
    "id": "685b2f58038a",
    "ccy": "EUR",
