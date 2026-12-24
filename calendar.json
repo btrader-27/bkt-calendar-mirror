@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T23:47:29Z",
+ "generated_at": "2026-12-24T00:47:49Z",
  "source": "forexfactory weekly feeds, mirrored via GitHub Actions",
  "currencies": [
   "AUD",
@@ -16,58 +16,16 @@
   "thisweek"
  ],
  "feeds_failed": [],
- "count": 215,
+ "count": 212,
  "count_by_impact": {
-  "low": 151,
+  "low": 148,
   "high": 35,
   "medium": 19,
   "holiday": 10
  },
- "first_instant": "2026-12-09T23:50:00Z",
+ "first_instant": "2026-12-10T07:00:00Z",
  "last_instant": "2026-12-25T13:00:00Z",
  "events": [
-  {
-   "id": "780cc3699601",
-   "ccy": "JPY",
-   "title": "BSI Manufacturing Index",
-   "impact": "low",
-   "instant": "2026-12-09T23:50:00Z",
-   "local_date": "2026-12-09",
-   "all_day": false,
-   "forecast": "8.2",
-   "previous": "7.6",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "26a1c59de46a",
-   "ccy": "JPY",
-   "title": "PPI y/y",
-   "impact": "low",
-   "instant": "2026-12-09T23:50:00Z",
-   "local_date": "2026-12-09",
-   "all_day": false,
-   "forecast": "7.1%",
-   "previous": "7.1%",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "800ea83b1b9a",
-   "ccy": "GBP",
-   "title": "RICS House Price Balance",
-   "impact": "low",
-   "instant": "2026-12-10T00:01:00Z",
-   "local_date": "2026-12-09",
-   "all_day": false,
-   "forecast": "-37%",
-   "previous": "-36%",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
   {
    "id": "07f25222221e",
    "ccy": "EUR",
