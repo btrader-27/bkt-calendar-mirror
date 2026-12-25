@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T14:47:27Z",
+ "generated_at": "2026-12-25T15:47:43Z",
  "source": "forexfactory weekly feeds, mirrored via GitHub Actions",
  "currencies": [
   "AUD",
@@ -16,30 +16,16 @@
   "thisweek"
  ],
  "feeds_failed": [],
- "count": 182,
+ "count": 181,
  "count_by_impact": {
-  "low": 124,
   "medium": 19,
+  "low": 123,
   "high": 29,
   "holiday": 10
  },
- "first_instant": "2026-12-11T15:30:00Z",
+ "first_instant": "2026-12-11T19:00:00Z",
  "last_instant": "2026-12-25T13:00:00Z",
  "events": [
-  {
-   "id": "6c5eabe7d185",
-   "ccy": "AUD",
-   "title": "CB Leading Index m/m",
-   "impact": "low",
-   "instant": "2026-12-11T15:30:00Z",
-   "local_date": "2026-12-11",
-   "all_day": false,
-   "forecast": "",
-   "previous": "0.0%",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
   {
    "id": "43142f5f400a",
    "ccy": "USD",
