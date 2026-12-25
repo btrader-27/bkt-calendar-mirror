@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T13:47:31Z",
+ "generated_at": "2026-12-25T14:47:27Z",
  "source": "forexfactory weekly feeds, mirrored via GitHub Actions",
  "currencies": [
   "AUD",
@@ -16,44 +16,16 @@
   "thisweek"
  ],
  "feeds_failed": [],
- "count": 184,
+ "count": 182,
  "count_by_impact": {
-  "low": 126,
+  "low": 124,
   "medium": 19,
   "high": 29,
   "holiday": 10
  },
- "first_instant": "2026-12-11T14:40:00Z",
+ "first_instant": "2026-12-11T15:30:00Z",
  "last_instant": "2026-12-25T13:00:00Z",
  "events": [
-  {
-   "id": "45626b8028fc",
-   "ccy": "USD",
-   "title": "FOMC Member Barkin Speaks",
-   "impact": "low",
-   "instant": "2026-12-11T14:40:00Z",
-   "local_date": "2026-12-11",
-   "all_day": false,
-   "forecast": "",
-   "previous": "",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "359dbb6fa89d",
-   "ccy": "USD",
-   "title": "FOMC Member Goolsbee Speaks",
-   "impact": "low",
-   "instant": "2026-12-11T14:40:00Z",
-   "local_date": "2026-12-11",
-   "all_day": false,
-   "forecast": "",
-   "previous": "",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
   {
    "id": "6c5eabe7d185",
    "ccy": "AUD",
