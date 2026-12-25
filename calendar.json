@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T12:47:28Z",
+ "generated_at": "2026-12-25T13:47:31Z",
  "source": "forexfactory weekly feeds, mirrored via GitHub Actions",
  "currencies": [
   "AUD",
@@ -16,30 +16,16 @@
   "thisweek"
  ],
  "feeds_failed": [],
- "count": 185,
+ "count": 184,
  "count_by_impact": {
-  "low": 127,
+  "low": 126,
   "medium": 19,
   "high": 29,
   "holiday": 10
  },
- "first_instant": "2026-12-11T13:30:00Z",
+ "first_instant": "2026-12-11T14:40:00Z",
  "last_instant": "2026-12-25T13:00:00Z",
  "events": [
-  {
-   "id": "a9d09039360a",
-   "ccy": "CAD",
-   "title": "Building Permits m/m",
-   "impact": "low",
-   "instant": "2026-12-11T13:30:00Z",
-   "local_date": "2026-12-11",
-   "all_day": false,
-   "forecast": "1.3%",
-   "previous": "-4.1%",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
   {
    "id": "45626b8028fc",
    "ccy": "USD",
