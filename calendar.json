@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T08:47:28Z",
+ "generated_at": "2026-12-25T09:47:37Z",
  "source": "forexfactory weekly feeds, mirrored via GitHub Actions",
  "currencies": [
   "AUD",
@@ -16,44 +16,16 @@
   "thisweek"
  ],
  "feeds_failed": [],
- "count": 190,
+ "count": 188,
  "count_by_impact": {
-  "low": 132,
+  "low": 130,
   "medium": 19,
   "high": 29,
   "holiday": 10
  },
- "first_instant": "2026-12-11T09:00:00Z",
+ "first_instant": "2026-12-11T10:00:00Z",
  "last_instant": "2026-12-25T13:00:00Z",
  "events": [
-  {
-   "id": "2c693c27dffd",
-   "ccy": "EUR",
-   "title": "Italian Industrial Production m/m",
-   "impact": "low",
-   "instant": "2026-12-11T09:00:00Z",
-   "local_date": "2026-12-11",
-   "all_day": false,
-   "forecast": "-0.2%",
-   "previous": "1.2%",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "a1fcd4a35035",
-   "ccy": "GBP",
-   "title": "Consumer Inflation Expectations",
-   "impact": "low",
-   "instant": "2026-12-11T09:30:00Z",
-   "local_date": "2026-12-11",
-   "all_day": false,
-   "forecast": "",
-   "previous": "3.2%",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
   {
    "id": "557b5c709fa0",
    "ccy": "EUR",
