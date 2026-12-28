@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T07:47:29Z",
+ "generated_at": "2026-12-28T08:47:28Z",
  "source": "forexfactory weekly feeds, mirrored via GitHub Actions",
  "currencies": [
   "AUD",
@@ -16,30 +16,16 @@
   "thisweek"
  ],
  "feeds_failed": [],
- "count": 208,
+ "count": 207,
  "count_by_impact": {
-  "low": 134,
   "high": 30,
   "medium": 18,
+  "low": 133,
   "holiday": 26
  },
- "first_instant": "2026-12-14T08:00:00Z",
+ "first_instant": "2026-12-14T13:30:00Z",
  "last_instant": "2027-01-01T13:00:00Z",
  "events": [
-  {
-   "id": "42d46286a837",
-   "ccy": "CHF",
-   "title": "SECO Consumer Climate",
-   "impact": "low",
-   "instant": "2026-12-14T08:00:00Z",
-   "local_date": "2026-12-14",
-   "all_day": false,
-   "forecast": "-40",
-   "previous": "-45",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
   {
    "id": "099640c13651",
    "ccy": "CAD",
