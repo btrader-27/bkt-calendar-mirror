@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T23:47:29Z",
+ "generated_at": "2026-12-28T00:47:30Z",
  "source": "forexfactory weekly feeds, mirrored via GitHub Actions",
  "currencies": [
   "AUD",
@@ -16,58 +16,16 @@
   "thisweek"
  ],
  "feeds_failed": [],
- "count": 212,
+ "count": 209,
  "count_by_impact": {
-  "low": 138,
+  "low": 135,
   "high": 30,
   "medium": 18,
   "holiday": 26
  },
- "first_instant": "2026-12-13T23:50:00Z",
+ "first_instant": "2026-12-14T04:30:00Z",
  "last_instant": "2027-01-01T13:00:00Z",
  "events": [
-  {
-   "id": "20c46667a9fc",
-   "ccy": "JPY",
-   "title": "Tankan Manufacturing Index",
-   "impact": "low",
-   "instant": "2026-12-13T23:50:00Z",
-   "local_date": "2026-12-13",
-   "all_day": false,
-   "forecast": "26",
-   "previous": "24",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "d89b98a3a747",
-   "ccy": "JPY",
-   "title": "Tankan Non-Manufacturing Index",
-   "impact": "low",
-   "instant": "2026-12-13T23:50:00Z",
-   "local_date": "2026-12-13",
-   "all_day": false,
-   "forecast": "35",
-   "previous": "35",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "04403683cf4d",
-   "ccy": "GBP",
-   "title": "Rightmove HPI m/m",
-   "impact": "low",
-   "instant": "2026-12-14T00:01:00Z",
-   "local_date": "2026-12-13",
-   "all_day": false,
-   "forecast": "",
-   "previous": "-1.8%",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
   {
    "id": "c3f19851f320",
    "ccy": "JPY",
