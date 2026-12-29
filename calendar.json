@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T14:47:27Z",
+ "generated_at": "2026-12-29T15:47:28Z",
  "source": "forexfactory weekly feeds, mirrored via GitHub Actions",
  "currencies": [
   "AUD",
@@ -16,30 +16,16 @@
   "thisweek"
  ],
  "feeds_failed": [],
- "count": 181,
+ "count": 180,
  "count_by_impact": {
-  "low": 114,
+  "low": 113,
   "medium": 17,
   "high": 24,
   "holiday": 26
  },
- "first_instant": "2026-12-15T15:00:00Z",
+ "first_instant": "2026-12-15T15:50:00Z",
  "last_instant": "2027-01-01T13:00:00Z",
  "events": [
-  {
-   "id": "fcadaf46441b",
-   "ccy": "USD",
-   "title": "FOMC Member Bowman Speaks",
-   "impact": "low",
-   "instant": "2026-12-15T15:00:00Z",
-   "local_date": "2026-12-15",
-   "all_day": false,
-   "forecast": "",
-   "previous": "",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
   {
    "id": "5cfef654ec17",
    "ccy": "NZD",
@@ -2344,7 +2330,7 @@
    "instant": "2026-12-30T15:30:00Z",
    "local_date": "2026-12-30",
    "all_day": false,
-   "forecast": "",
+   "forecast": "-0.5M",
    "previous": "0.8M",
    "actual": "",
    "source": "forexfactory",
