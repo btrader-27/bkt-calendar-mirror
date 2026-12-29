@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T19:47:29Z",
+ "generated_at": "2026-12-29T20:47:28Z",
  "source": "forexfactory weekly feeds, mirrored via GitHub Actions",
  "currencies": [
   "AUD",
@@ -16,30 +16,16 @@
   "thisweek"
  ],
  "feeds_failed": [],
- "count": 177,
+ "count": 176,
  "count_by_impact": {
-  "low": 111,
+  "low": 110,
   "high": 24,
   "medium": 16,
   "holiday": 26
  },
- "first_instant": "2026-12-15T20:00:00Z",
+ "first_instant": "2026-12-15T21:00:00Z",
  "last_instant": "2027-01-01T13:00:00Z",
  "events": [
-  {
-   "id": "7eec248f4458",
-   "ccy": "NZD",
-   "title": "Westpac Consumer Sentiment",
-   "impact": "low",
-   "instant": "2026-12-15T20:00:00Z",
-   "local_date": "2026-12-15",
-   "all_day": false,
-   "forecast": "",
-   "previous": "89.5",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
   {
    "id": "fb692acade36",
    "ccy": "USD",
