@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T09:47:30Z",
+ "generated_at": "2026-12-29T10:47:32Z",
  "source": "forexfactory weekly feeds, mirrored via GitHub Actions",
  "currencies": [
   "AUD",
@@ -16,58 +16,16 @@
   "thisweek"
  ],
  "feeds_failed": [],
- "count": 192,
+ "count": 189,
  "count_by_impact": {
-  "low": 123,
+  "low": 120,
   "high": 26,
   "medium": 17,
   "holiday": 26
  },
- "first_instant": "2026-12-15T10:00:00Z",
+ "first_instant": "2026-12-15T12:00:00Z",
  "last_instant": "2027-01-01T13:00:00Z",
  "events": [
-  {
-   "id": "70caf4dd9c72",
-   "ccy": "EUR",
-   "title": "German ZEW Economic Sentiment",
-   "impact": "low",
-   "instant": "2026-12-15T10:00:00Z",
-   "local_date": "2026-12-15",
-   "all_day": false,
-   "forecast": "31.5",
-   "previous": "35.6",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "ba8fb8d67c37",
-   "ccy": "EUR",
-   "title": "Industrial Production m/m",
-   "impact": "low",
-   "instant": "2026-12-15T10:00:00Z",
-   "local_date": "2026-12-15",
-   "all_day": false,
-   "forecast": "-0.1%",
-   "previous": "0.2%",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "a86025729015",
-   "ccy": "EUR",
-   "title": "ZEW Economic Sentiment",
-   "impact": "low",
-   "instant": "2026-12-15T10:00:00Z",
-   "local_date": "2026-12-15",
-   "all_day": false,
-   "forecast": "23.3",
-   "previous": "26.5",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
   {
    "id": "92db8615de75",
    "ccy": "USD",
