@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T13:47:28Z",
+ "generated_at": "2026-12-29T14:47:27Z",
  "source": "forexfactory weekly feeds, mirrored via GitHub Actions",
  "currencies": [
   "AUD",
@@ -16,30 +16,16 @@
   "thisweek"
  ],
  "feeds_failed": [],
- "count": 182,
+ "count": 181,
  "count_by_impact": {
-  "low": 115,
+  "low": 114,
   "medium": 17,
   "high": 24,
   "holiday": 26
  },
- "first_instant": "2026-12-15T14:13:00Z",
+ "first_instant": "2026-12-15T15:00:00Z",
  "last_instant": "2027-01-01T13:00:00Z",
  "events": [
-  {
-   "id": "e54e0bd5c830",
-   "ccy": "NZD",
-   "title": "GDT Price Index",
-   "impact": "low",
-   "instant": "2026-12-15T14:13:00Z",
-   "local_date": "2026-12-15",
-   "all_day": false,
-   "forecast": "",
-   "previous": "-3.6%",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
   {
    "id": "fcadaf46441b",
    "ccy": "USD",
