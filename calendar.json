@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T09:47:30Z",
+ "generated_at": "2026-12-30T10:47:42Z",
  "source": "forexfactory weekly feeds, mirrored via GitHub Actions",
  "currencies": [
   "AUD",
@@ -16,44 +16,16 @@
   "thisweek"
  ],
  "feeds_failed": [],
- "count": 150,
+ "count": 148,
  "count_by_impact": {
-  "low": 91,
   "high": 23,
+  "low": 89,
   "medium": 10,
   "holiday": 26
  },
- "first_instant": "2026-12-16T10:00:00Z",
+ "first_instant": "2026-12-16T13:30:00Z",
  "last_instant": "2027-01-01T13:00:00Z",
  "events": [
-  {
-   "id": "150c01c9ecdd",
-   "ccy": "EUR",
-   "title": "Italian Trade Balance",
-   "impact": "low",
-   "instant": "2026-12-16T10:00:00Z",
-   "local_date": "2026-12-16",
-   "all_day": false,
-   "forecast": "2.87B",
-   "previous": "2.08B",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "f8ced7588701",
-   "ccy": "EUR",
-   "title": "Trade Balance",
-   "impact": "low",
-   "instant": "2026-12-16T10:00:00Z",
-   "local_date": "2026-12-16",
-   "all_day": false,
-   "forecast": "-5.2B",
-   "previous": "-8.7B",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
   {
    "id": "c26c79467d7f",
    "ccy": "USD",
