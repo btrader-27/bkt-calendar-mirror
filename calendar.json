@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T07:47:44Z",
+ "generated_at": "2026-12-30T08:47:28Z",
  "source": "forexfactory weekly feeds, mirrored via GitHub Actions",
  "currencies": [
   "AUD",
@@ -16,72 +16,16 @@
   "thisweek"
  ],
  "feeds_failed": [],
- "count": 159,
+ "count": 155,
  "count_by_impact": {
-  "medium": 16,
   "low": 94,
+  "medium": 12,
   "high": 23,
   "holiday": 26
  },
- "first_instant": "2026-12-16T08:15:00Z",
+ "first_instant": "2026-12-16T09:00:00Z",
  "last_instant": "2027-01-01T13:00:00Z",
  "events": [
-  {
-   "id": "6e7839127fe2",
-   "ccy": "EUR",
-   "title": "French Flash Manufacturing PMI",
-   "impact": "medium",
-   "instant": "2026-12-16T08:15:00Z",
-   "local_date": "2026-12-16",
-   "all_day": false,
-   "forecast": "47.9",
-   "previous": "47.9",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "461d037d11d4",
-   "ccy": "EUR",
-   "title": "French Flash Services PMI",
-   "impact": "medium",
-   "instant": "2026-12-16T08:15:00Z",
-   "local_date": "2026-12-16",
-   "all_day": false,
-   "forecast": "48.1",
-   "previous": "46.6",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "1a198d6cd8cf",
-   "ccy": "EUR",
-   "title": "German Flash Manufacturing PMI",
-   "impact": "medium",
-   "instant": "2026-12-16T08:30:00Z",
-   "local_date": "2026-12-16",
-   "all_day": false,
-   "forecast": "54.8",
-   "previous": "55.0",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "1220739e876a",
-   "ccy": "EUR",
-   "title": "German Flash Services PMI",
-   "impact": "medium",
-   "instant": "2026-12-16T08:30:00Z",
-   "local_date": "2026-12-16",
-   "all_day": false,
-   "forecast": "54.6",
-   "previous": "54.0",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
   {
    "id": "7729728378e8",
    "ccy": "EUR",
