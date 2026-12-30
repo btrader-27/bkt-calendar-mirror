@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T03:47:51Z",
+ "generated_at": "2026-12-30T04:47:30Z",
  "source": "forexfactory weekly feeds, mirrored via GitHub Actions",
  "currencies": [
   "AUD",
@@ -16,30 +16,16 @@
   "thisweek"
  ],
  "feeds_failed": [],
- "count": 165,
+ "count": 164,
  "count_by_impact": {
-  "low": 99,
   "high": 24,
+  "low": 98,
   "medium": 16,
   "holiday": 26
  },
- "first_instant": "2026-12-16T04:30:00Z",
+ "first_instant": "2026-12-16T07:00:00Z",
  "last_instant": "2027-01-01T13:00:00Z",
  "events": [
-  {
-   "id": "22ff894f4fa9",
-   "ccy": "JPY",
-   "title": "Tertiary Industry Activity m/m",
-   "impact": "low",
-   "instant": "2026-12-16T04:30:00Z",
-   "local_date": "2026-12-15",
-   "all_day": false,
-   "forecast": "0.7%",
-   "previous": "-0.5%",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
   {
    "id": "8599715b0f01",
    "ccy": "GBP",
