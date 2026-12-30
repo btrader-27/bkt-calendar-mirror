@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T06:47:30Z",
+ "generated_at": "2026-12-30T07:47:44Z",
  "source": "forexfactory weekly feeds, mirrored via GitHub Actions",
  "currencies": [
   "AUD",
@@ -16,86 +16,16 @@
   "thisweek"
  ],
  "feeds_failed": [],
- "count": 164,
+ "count": 159,
  "count_by_impact": {
-  "high": 24,
-  "low": 98,
   "medium": 16,
+  "low": 94,
+  "high": 23,
   "holiday": 26
  },
- "first_instant": "2026-12-16T07:00:00Z",
+ "first_instant": "2026-12-16T08:15:00Z",
  "last_instant": "2027-01-01T13:00:00Z",
  "events": [
-  {
-   "id": "8599715b0f01",
-   "ccy": "GBP",
-   "title": "CPI y/y",
-   "impact": "high",
-   "instant": "2026-12-16T07:00:00Z",
-   "local_date": "2026-12-16",
-   "all_day": false,
-   "forecast": "3.7%",
-   "previous": "3.6%",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "9d5ebbde5d49",
-   "ccy": "GBP",
-   "title": "Core CPI y/y",
-   "impact": "low",
-   "instant": "2026-12-16T07:00:00Z",
-   "local_date": "2026-12-16",
-   "all_day": false,
-   "forecast": "2.9%",
-   "previous": "2.8%",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "0922cbd88a87",
-   "ccy": "GBP",
-   "title": "PPI Input m/m",
-   "impact": "low",
-   "instant": "2026-12-16T07:00:00Z",
-   "local_date": "2026-12-16",
-   "all_day": false,
-   "forecast": "-0.5%",
-   "previous": "2.2%",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "0ea30514ac4a",
-   "ccy": "GBP",
-   "title": "PPI Output m/m",
-   "impact": "low",
-   "instant": "2026-12-16T07:00:00Z",
-   "local_date": "2026-12-16",
-   "all_day": false,
-   "forecast": "-0.1%",
-   "previous": "0.4%",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "a35656d32f8d",
-   "ccy": "GBP",
-   "title": "RPI y/y",
-   "impact": "low",
-   "instant": "2026-12-16T07:00:00Z",
-   "local_date": "2026-12-16",
-   "all_day": false,
-   "forecast": "4.5%",
-   "previous": "4.2%",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
   {
    "id": "6e7839127fe2",
    "ccy": "EUR",
