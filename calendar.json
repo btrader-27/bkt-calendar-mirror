@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T08:47:28Z",
+ "generated_at": "2026-12-30T09:47:30Z",
  "source": "forexfactory weekly feeds, mirrored via GitHub Actions",
  "currencies": [
   "AUD",
@@ -16,86 +16,16 @@
   "thisweek"
  ],
  "feeds_failed": [],
- "count": 155,
+ "count": 150,
  "count_by_impact": {
-  "low": 94,
-  "medium": 12,
+  "low": 91,
   "high": 23,
+  "medium": 10,
   "holiday": 26
  },
- "first_instant": "2026-12-16T09:00:00Z",
+ "first_instant": "2026-12-16T10:00:00Z",
  "last_instant": "2027-01-01T13:00:00Z",
  "events": [
-  {
-   "id": "7729728378e8",
-   "ccy": "EUR",
-   "title": "Flash Manufacturing PMI",
-   "impact": "low",
-   "instant": "2026-12-16T09:00:00Z",
-   "local_date": "2026-12-16",
-   "all_day": false,
-   "forecast": "52.9",
-   "previous": "52.9",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "20d7cd655efc",
-   "ccy": "EUR",
-   "title": "Flash Services PMI",
-   "impact": "low",
-   "instant": "2026-12-16T09:00:00Z",
-   "local_date": "2026-12-16",
-   "all_day": false,
-   "forecast": "51.6",
-   "previous": "51.2",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "3f42b88a3c1d",
-   "ccy": "GBP",
-   "title": "Flash Manufacturing PMI",
-   "impact": "medium",
-   "instant": "2026-12-16T09:30:00Z",
-   "local_date": "2026-12-16",
-   "all_day": false,
-   "forecast": "52.9",
-   "previous": "52.7",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "b29b2cb2e66a",
-   "ccy": "GBP",
-   "title": "Flash Services PMI",
-   "impact": "medium",
-   "instant": "2026-12-16T09:30:00Z",
-   "local_date": "2026-12-16",
-   "all_day": false,
-   "forecast": "53.0",
-   "previous": "52.0",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "9afee585b2f7",
-   "ccy": "GBP",
-   "title": "HPI y/y",
-   "impact": "low",
-   "instant": "2026-12-16T09:30:00Z",
-   "local_date": "2026-12-16",
-   "all_day": false,
-   "forecast": "1.0%",
-   "previous": "1.2%",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
   {
    "id": "150c01c9ecdd",
    "ccy": "EUR",
