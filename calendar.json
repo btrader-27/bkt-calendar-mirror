@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T14:47:30Z",
+ "generated_at": "2026-12-30T15:47:28Z",
  "source": "forexfactory weekly feeds, mirrored via GitHub Actions",
  "currencies": [
   "AUD",
@@ -16,58 +16,16 @@
   "thisweek"
  ],
  "feeds_failed": [],
- "count": 140,
+ "count": 137,
  "count_by_impact": {
-  "low": 83,
   "high": 21,
+  "low": 80,
   "medium": 10,
   "holiday": 26
  },
- "first_instant": "2026-12-16T15:00:00Z",
+ "first_instant": "2026-12-16T21:45:00Z",
  "last_instant": "2027-01-01T13:00:00Z",
  "events": [
-  {
-   "id": "48942a1e5cac",
-   "ccy": "USD",
-   "title": "Business Inventories m/m",
-   "impact": "low",
-   "instant": "2026-12-16T15:00:00Z",
-   "local_date": "2026-12-16",
-   "all_day": false,
-   "forecast": "0.7%",
-   "previous": "0.5%",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "379d36972b32",
-   "ccy": "USD",
-   "title": "NAHB Housing Market Index",
-   "impact": "low",
-   "instant": "2026-12-16T15:00:00Z",
-   "local_date": "2026-12-16",
-   "all_day": false,
-   "forecast": "25",
-   "previous": "25",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "3c51207b22a0",
-   "ccy": "USD",
-   "title": "Crude Oil Inventories",
-   "impact": "low",
-   "instant": "2026-12-16T15:30:00Z",
-   "local_date": "2026-12-16",
-   "all_day": false,
-   "forecast": "2.1M",
-   "previous": "2.4M",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
   {
    "id": "a3a30c594949",
    "ccy": "NZD",
