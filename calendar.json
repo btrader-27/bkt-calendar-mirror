@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T20:47:42Z",
+ "generated_at": "2026-12-30T21:47:29Z",
  "source": "forexfactory weekly feeds, mirrored via GitHub Actions",
  "currencies": [
   "AUD",
@@ -16,30 +16,16 @@
   "thisweek"
  ],
  "feeds_failed": [],
- "count": 137,
+ "count": 136,
  "count_by_impact": {
-  "high": 21,
   "low": 80,
+  "high": 20,
   "medium": 10,
   "holiday": 26
  },
- "first_instant": "2026-12-16T21:45:00Z",
+ "first_instant": "2026-12-17T00:00:00Z",
  "last_instant": "2027-01-01T13:00:00Z",
  "events": [
-  {
-   "id": "a3a30c594949",
-   "ccy": "NZD",
-   "title": "GDP q/q",
-   "impact": "high",
-   "instant": "2026-12-16T21:45:00Z",
-   "local_date": "2026-12-16",
-   "all_day": false,
-   "forecast": "0.5%",
-   "previous": "0.2%",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
   {
    "id": "e6795ec7edae",
    "ccy": "AUD",
