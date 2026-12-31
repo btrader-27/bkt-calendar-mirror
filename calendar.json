@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T22:47:29Z",
+ "generated_at": "2026-12-31T23:47:25Z",
  "source": "forexfactory weekly feeds, mirrored via GitHub Actions",
  "currencies": [
   "AUD",
@@ -16,30 +16,16 @@
   "thisweek"
  ],
  "feeds_failed": [],
- "count": 106,
+ "count": 105,
  "count_by_impact": {
-  "low": 60,
+  "low": 59,
   "high": 12,
   "medium": 8,
   "holiday": 26
  },
- "first_instant": "2026-12-17T23:30:00Z",
+ "first_instant": "2026-12-18T00:00:00Z",
  "last_instant": "2027-01-01T13:00:00Z",
  "events": [
-  {
-   "id": "ab101f14b0a7",
-   "ccy": "JPY",
-   "title": "National Core CPI y/y",
-   "impact": "low",
-   "instant": "2026-12-17T23:30:00Z",
-   "local_date": "2026-12-17",
-   "all_day": false,
-   "forecast": "2.6%",
-   "previous": "2.2%",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
   {
    "id": "f46a57461985",
    "ccy": "NZD",
