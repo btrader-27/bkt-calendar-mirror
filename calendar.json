@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T08:47:28Z",
+ "generated_at": "2026-12-31T09:47:27Z",
  "source": "forexfactory weekly feeds, mirrored via GitHub Actions",
  "currencies": [
   "AUD",
@@ -16,30 +16,16 @@
   "thisweek"
  ],
  "feeds_failed": [],
- "count": 132,
+ "count": 131,
  "count_by_impact": {
-  "low": 78,
+  "low": 77,
   "medium": 10,
   "high": 18,
   "holiday": 26
  },
- "first_instant": "2026-12-17T09:00:00Z",
+ "first_instant": "2026-12-17T10:00:00Z",
  "last_instant": "2027-01-01T13:00:00Z",
  "events": [
-  {
-   "id": "0384c7fcbcb3",
-   "ccy": "EUR",
-   "title": "German ifo Business Climate",
-   "impact": "low",
-   "instant": "2026-12-17T09:00:00Z",
-   "local_date": "2026-12-17",
-   "all_day": false,
-   "forecast": "90.9",
-   "previous": "90.6",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
   {
    "id": "3b5e4a7b50ff",
    "ccy": "EUR",
