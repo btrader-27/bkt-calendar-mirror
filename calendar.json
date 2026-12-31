@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T14:47:26Z",
+ "generated_at": "2026-12-31T15:47:25Z",
  "source": "forexfactory weekly feeds, mirrored via GitHub Actions",
  "currencies": [
   "AUD",
@@ -16,44 +16,16 @@
   "thisweek"
  ],
  "feeds_failed": [],
- "count": 111,
+ "count": 109,
  "count_by_impact": {
-  "low": 65,
+  "low": 63,
   "high": 12,
   "medium": 8,
   "holiday": 26
  },
- "first_instant": "2026-12-17T15:00:00Z",
+ "first_instant": "2026-12-17T19:00:00Z",
  "last_instant": "2027-01-01T13:00:00Z",
  "events": [
-  {
-   "id": "8bc047341c9f",
-   "ccy": "USD",
-   "title": "Pending Home Sales m/m",
-   "impact": "low",
-   "instant": "2026-12-17T15:00:00Z",
-   "local_date": "2026-12-17",
-   "all_day": false,
-   "forecast": "0.2%",
-   "previous": "-4.7%",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "2e41f95f1735",
-   "ccy": "USD",
-   "title": "Natural Gas Storage",
-   "impact": "low",
-   "instant": "2026-12-17T15:30:00Z",
-   "local_date": "2026-12-17",
-   "all_day": false,
-   "forecast": "-43B",
-   "previous": "-23B",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
   {
    "id": "e9bb851dc968",
    "ccy": "GBP",
