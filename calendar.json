@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T13:47:27Z",
+ "generated_at": "2026-12-31T14:47:26Z",
  "source": "forexfactory weekly feeds, mirrored via GitHub Actions",
  "currencies": [
   "AUD",
@@ -16,30 +16,16 @@
   "thisweek"
  ],
  "feeds_failed": [],
- "count": 112,
+ "count": 111,
  "count_by_impact": {
-  "low": 66,
+  "low": 65,
   "high": 12,
   "medium": 8,
   "holiday": 26
  },
- "first_instant": "2026-12-17T14:35:00Z",
+ "first_instant": "2026-12-17T15:00:00Z",
  "last_instant": "2027-01-01T13:00:00Z",
  "events": [
-  {
-   "id": "2a2ba103e534",
-   "ccy": "CAD",
-   "title": "NHPI m/m",
-   "impact": "low",
-   "instant": "2026-12-17T14:35:00Z",
-   "local_date": "2026-12-17",
-   "all_day": false,
-   "forecast": "-0.1%",
-   "previous": "-0.2%",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
   {
    "id": "8bc047341c9f",
    "ccy": "USD",
