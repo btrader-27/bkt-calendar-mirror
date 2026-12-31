@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T11:47:29Z",
+ "generated_at": "2026-12-31T12:47:31Z",
  "source": "forexfactory weekly feeds, mirrored via GitHub Actions",
  "currencies": [
   "AUD",
@@ -16,72 +16,16 @@
   "thisweek"
  ],
  "feeds_failed": [],
- "count": 128,
+ "count": 124,
  "count_by_impact": {
-  "low": 75,
-  "high": 18,
+  "high": 15,
+  "low": 74,
   "medium": 9,
   "holiday": 26
  },
- "first_instant": "2026-12-17T12:00:00Z",
+ "first_instant": "2026-12-17T13:15:00Z",
  "last_instant": "2027-01-01T13:00:00Z",
  "events": [
-  {
-   "id": "09443c777405",
-   "ccy": "GBP",
-   "title": "BOE Inflation Letter",
-   "impact": "low",
-   "instant": "2026-12-17T12:00:00Z",
-   "local_date": "2026-12-17",
-   "all_day": false,
-   "forecast": "",
-   "previous": "",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "e150dd0d0172",
-   "ccy": "GBP",
-   "title": "MPC Official Bank Rate Votes",
-   "impact": "high",
-   "instant": "2026-12-17T12:00:00Z",
-   "local_date": "2026-12-17",
-   "all_day": false,
-   "forecast": "5-0-4",
-   "previous": "9-0-0",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "3b78c1260d15",
-   "ccy": "GBP",
-   "title": "Monetary Policy Summary",
-   "impact": "high",
-   "instant": "2026-12-17T12:00:00Z",
-   "local_date": "2026-12-17",
-   "all_day": false,
-   "forecast": "",
-   "previous": "",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "25ae91d2e094",
-   "ccy": "GBP",
-   "title": "Official Bank Rate",
-   "impact": "high",
-   "instant": "2026-12-17T12:00:00Z",
-   "local_date": "2026-12-17",
-   "all_day": false,
-   "forecast": "4.25%",
-   "previous": "4.00%",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
   {
    "id": "913d72728d0f",
    "ccy": "EUR",
