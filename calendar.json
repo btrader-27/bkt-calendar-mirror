@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T14:47:24Z",
+ "generated_at": "2027-01-01T15:47:25Z",
  "source": "forexfactory weekly feeds, mirrored via GitHub Actions",
  "currencies": [
   "AUD",
@@ -16,58 +16,16 @@
   "thisweek"
  ],
  "feeds_failed": [],
- "count": 88,
+ "count": 85,
  "count_by_impact": {
-  "low": 49,
-  "medium": 6,
+  "low": 48,
+  "medium": 4,
   "high": 7,
   "holiday": 26
  },
- "first_instant": "2026-12-18T15:00:00Z",
+ "first_instant": "2026-12-21T00:30:00Z",
  "last_instant": "2027-01-01T13:00:00Z",
  "events": [
-  {
-   "id": "a9aa15036373",
-   "ccy": "USD",
-   "title": "CB Leading Index m/m",
-   "impact": "low",
-   "instant": "2026-12-18T15:00:00Z",
-   "local_date": "2026-12-18",
-   "all_day": false,
-   "forecast": "-0.1%",
-   "previous": "-0.3%",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "28981472f4bb",
-   "ccy": "USD",
-   "title": "Revised UoM Consumer Sentiment",
-   "impact": "medium",
-   "instant": "2026-12-18T15:00:00Z",
-   "local_date": "2026-12-18",
-   "all_day": false,
-   "forecast": "55.8",
-   "previous": "55.7",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "c50647f2b2a1",
-   "ccy": "USD",
-   "title": "Revised UoM Inflation Expectations",
-   "impact": "medium",
-   "instant": "2026-12-18T15:00:00Z",
-   "local_date": "2026-12-18",
-   "all_day": false,
-   "forecast": "",
-   "previous": "3.5%",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
   {
    "id": "1903d3bcecea",
    "ccy": "AUD",
