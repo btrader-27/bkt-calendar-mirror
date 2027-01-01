@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T06:47:24Z",
+ "generated_at": "2027-01-01T07:47:26Z",
  "source": "forexfactory weekly feeds, mirrored via GitHub Actions",
  "currencies": [
   "AUD",
@@ -16,58 +16,16 @@
   "thisweek"
  ],
  "feeds_failed": [],
- "count": 98,
+ "count": 95,
  "count_by_impact": {
-  "low": 57,
-  "medium": 8,
+  "low": 55,
+  "medium": 7,
   "high": 7,
   "holiday": 26
  },
- "first_instant": "2026-12-18T07:00:00Z",
+ "first_instant": "2026-12-18T09:00:00Z",
  "last_instant": "2027-01-01T13:00:00Z",
  "events": [
-  {
-   "id": "01cf9375a668",
-   "ccy": "EUR",
-   "title": "German GfK Consumer Climate",
-   "impact": "low",
-   "instant": "2026-12-18T07:00:00Z",
-   "local_date": "2026-12-18",
-   "all_day": false,
-   "forecast": "-29.7",
-   "previous": "-30.2",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "69814601e688",
-   "ccy": "EUR",
-   "title": "German PPI m/m",
-   "impact": "low",
-   "instant": "2026-12-18T07:00:00Z",
-   "local_date": "2026-12-18",
-   "all_day": false,
-   "forecast": "-0.1%",
-   "previous": "1.4%",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
-  {
-   "id": "1080f57291fa",
-   "ccy": "GBP",
-   "title": "Retail Sales m/m",
-   "impact": "medium",
-   "instant": "2026-12-18T07:00:00Z",
-   "local_date": "2026-12-18",
-   "all_day": false,
-   "forecast": "-0.3%",
-   "previous": "0.7%",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
   {
    "id": "e72957314c25",
    "ccy": "EUR",
