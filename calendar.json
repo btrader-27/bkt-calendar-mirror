@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T13:47:45Z",
+ "generated_at": "2027-01-01T14:47:24Z",
  "source": "forexfactory weekly feeds, mirrored via GitHub Actions",
  "currencies": [
   "AUD",
@@ -16,30 +16,16 @@
   "thisweek"
  ],
  "feeds_failed": [],
- "count": 89,
+ "count": 88,
  "count_by_impact": {
-  "low": 50,
+  "low": 49,
   "medium": 6,
   "high": 7,
   "holiday": 26
  },
- "first_instant": "2026-12-18T14:00:00Z",
+ "first_instant": "2026-12-18T15:00:00Z",
  "last_instant": "2027-01-01T13:00:00Z",
  "events": [
-  {
-   "id": "5ab580051ac8",
-   "ccy": "EUR",
-   "title": "Belgian NBB Business Climate",
-   "impact": "low",
-   "instant": "2026-12-18T14:00:00Z",
-   "local_date": "2026-12-18",
-   "all_day": false,
-   "forecast": "-14.1",
-   "previous": "-14.7",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
   {
    "id": "a9aa15036373",
    "ccy": "USD",
