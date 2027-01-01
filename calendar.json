@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T08:47:26Z",
+ "generated_at": "2027-01-01T09:47:23Z",
  "source": "forexfactory weekly feeds, mirrored via GitHub Actions",
  "currencies": [
   "AUD",
@@ -16,30 +16,16 @@
   "thisweek"
  ],
  "feeds_failed": [],
- "count": 95,
+ "count": 94,
  "count_by_impact": {
-  "low": 55,
+  "low": 54,
   "medium": 7,
   "high": 7,
   "holiday": 26
  },
- "first_instant": "2026-12-18T09:00:00Z",
+ "first_instant": "2026-12-18T11:00:00Z",
  "last_instant": "2027-01-01T13:00:00Z",
  "events": [
-  {
-   "id": "e72957314c25",
-   "ccy": "EUR",
-   "title": "Current Account",
-   "impact": "low",
-   "instant": "2026-12-18T09:00:00Z",
-   "local_date": "2026-12-18",
-   "all_day": false,
-   "forecast": "10.2B",
-   "previous": "12.5B",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
   {
    "id": "40787092bd7b",
    "ccy": "GBP",
