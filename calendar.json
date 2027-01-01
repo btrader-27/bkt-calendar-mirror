@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T05:47:27Z",
+ "generated_at": "2027-01-01T06:47:24Z",
  "source": "forexfactory weekly feeds, mirrored via GitHub Actions",
  "currencies": [
   "AUD",
@@ -16,30 +16,16 @@
   "thisweek"
  ],
  "feeds_failed": [],
- "count": 99,
+ "count": 98,
  "count_by_impact": {
-  "high": 8,
   "low": 57,
   "medium": 8,
+  "high": 7,
   "holiday": 26
  },
- "first_instant": "2026-12-18T06:30:00Z",
+ "first_instant": "2026-12-18T07:00:00Z",
  "last_instant": "2027-01-01T13:00:00Z",
  "events": [
-  {
-   "id": "145c261d849d",
-   "ccy": "JPY",
-   "title": "BOJ Press Conference",
-   "impact": "high",
-   "instant": "2026-12-18T06:30:00Z",
-   "local_date": "2026-12-18",
-   "all_day": false,
-   "forecast": "",
-   "previous": "",
-   "actual": "",
-   "source": "forexfactory",
-   "feed": "thisweek"
-  },
   {
    "id": "01cf9375a668",
    "ccy": "EUR",
