@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T02:47:24Z",
+ "generated_at": "2027-01-02T03:47:23Z",
  "source": "forexfactory weekly feeds, mirrored via GitHub Actions",
  "currencies": [
   "AUD",
@@ -16,15 +16,15 @@
   "thisweek"
  ],
  "feeds_failed": [],
- "count": 85,
+ "count": 86,
  "count_by_impact": {
   "low": 48,
-  "medium": 4,
+  "medium": 5,
   "high": 7,
   "holiday": 26
  },
  "first_instant": "2026-12-21T00:30:00Z",
- "last_instant": "2027-01-01T13:00:00Z",
+ "last_instant": "2027-01-02T14:00:00Z",
  "events": [
   {
    "id": "1903d3bcecea",
@@ -1210,6 +1210,20 @@
    "instant": "2027-01-01T13:00:00Z",
    "local_date": "2027-01-01",
    "all_day": true,
+   "forecast": "",
+   "previous": "",
+   "actual": "",
+   "source": "forexfactory",
+   "feed": "thisweek"
+  },
+  {
+   "id": "3ba167f7ac4f",
+   "ccy": "USD",
+   "title": "President Trump Speaks",
+   "impact": "medium",
+   "instant": "2027-01-02T14:00:00Z",
+   "local_date": "2027-01-02",
+   "all_day": false,
    "forecast": "",
    "previous": "",
    "actual": "",
